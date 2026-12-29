@@ -1,0 +1,1070 @@
+{
+  "batch": "12_uis_gpt56",
+  "timestamp": "20261110_100623",
+  "model": "gpt-5.6",
+  "total_uis": 12,
+  "total_evaluations": 36,
+  "successful_evaluations": 36,
+  "failed_evaluations": 0,
+  "results": {
+    "01": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Small, light-gray supporting text in the product details, newsletter section, and footer",
+            "rationale": "Several secondary text elements have very small type and weak contrast against their backgrounds, making important product, subscription, and support information harder to scan and read.",
+            "improvement_suggestion": "Increase the font size and contrast of supporting text, especially product attributes, newsletter copy, and footer links, while preserving a clear visual hierarchy.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Unlabeled icon row beneath the LUXE footer description",
+            "rationale": "The globe, camera-style, and share icons do not visibly identify their destinations or purposes. Users must interpret and remember what each symbol represents.",
+            "improvement_suggestion": "Add concise visible labels or recognizable platform names alongside the icons so their purposes are immediately apparent.",
+            "severity": 1
+          }
+        ],
+        "error": null
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Icon-only controls in the header and social links in the footer",
+            "rationale": "Several controls are represented only by small icons without visible labels, including the menu, search, account, shopping bag, and footer social icons. Some of these symbols—particularly the footer icons—may require users to recall or infer their meaning.",
+            "improvement_suggestion": "Add concise visible labels where practical, or pair less familiar icons with text while retaining the icons as supporting cues.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Small typography in the navigation, product details, newsletter description, and footer",
+            "rationale": "Multiple areas use very small text, making important navigation, product information, subscription details, and support links difficult to scan and read despite the available space.",
+            "improvement_suggestion": "Increase the base font size and line height for secondary text and links, especially in the product grid and footer, while preserving the existing visual hierarchy.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Featured product cards",
+            "rationale": "The cards display product imagery, names, variants, and prices but provide no visible action label or other clear affordance indicating how users can proceed to product details or purchasing.",
+            "improvement_suggestion": "Add a clearly visible action such as “View Product” or “Shop Now,” or provide a consistent visual affordance that identifies each card as actionable.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Exclusive Access email field",
+            "rationale": "The email field is identified only by placeholder text and has no visible persistent label, weakening identification of the field and its expected content.",
+            "improvement_suggestion": "Add a visible “Email address” label above or beside the field while retaining concise example or hint text if needed.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Unlabeled footer icons beneath the LUXE description",
+            "rationale": "The three icons appear without text labels, and at least some of their meanings or destinations are not immediately recognizable from appearance alone.",
+            "improvement_suggestion": "Add visible labels beside the icons or use clearly identified social-platform icons with accompanying accessible names.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Small gray supporting text in the product cards, newsletter section, and footer",
+            "rationale": "Several supporting labels and descriptions are rendered in very small, low-emphasis text, making important product and support information visually difficult to scan relative to the surrounding content.",
+            "improvement_suggestion": "Increase the font size and contrast of supporting text, particularly product attributes, footer links, and newsletter copy, while preserving the existing visual hierarchy.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      }
+    },
+    "02": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Selected color swatch and product image gallery",
+            "rationale": "The black swatch is visually marked as selected, but the main product image shows a light cream shoe. The gallery also includes a black high-top shoe that differs substantially from the named low-top product, making the displayed product or variant unclear.",
+            "improvement_suggestion": "Ensure the main image and every gallery image correspond to the selected color and the same product model. Replace unrelated imagery and clearly distinguish any images intended to show other variants.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Color-selection swatches",
+            "rationale": "The three color options are represented only by colored circles, without visible color names. Users must interpret the colors visually and cannot readily confirm the exact option represented by each swatch.",
+            "improvement_suggestion": "Display a visible color name for the selected option and provide persistent text labels for each swatch, such as Black, Gray, and Cream.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Size Guide, product description, review metadata, navigation, and footer text",
+            "rationale": "Several informational elements use extremely small, faint text. This weakens visual hierarchy and makes relevant product and support information unnecessarily difficult to read or notice.",
+            "improvement_suggestion": "Increase font sizes and contrast for secondary text, especially the Size Guide and product details, while maintaining a clear hierarchy between primary and supporting information.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Product image gallery",
+            "rationale": "The gallery mixes images of the advertised white low-top shoe with a visibly different black high-top shoe, making it unclear which product is being offered.",
+            "improvement_suggestion": "Include only images of the same product model and clearly separate recommendations or related products from the product gallery.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Selected color swatch and main product image",
+            "rationale": "The black swatch has the visible selection outline, while the main image shows a white shoe. These conflicting visual states make the currently presented color unclear.",
+            "improvement_suggestion": "Ensure the selected swatch and all primary product imagery consistently represent the same color variant.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Color selection swatches",
+            "rationale": "The swatches are presented without visible color names, requiring users to identify and remember variants from color alone. The very light swatch is especially ambiguous against the page background.",
+            "improvement_suggestion": "Add persistent text labels such as Black, Gray, and Yellow beside or beneath each swatch, and retain a clear selected-state indicator.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Size Guide link, product description, review metadata, and footer text",
+            "rationale": "Several informational labels use very small, faint text, weakening readability and visual hierarchy despite ample available space.",
+            "improvement_suggestion": "Increase the font size and contrast of secondary text while maintaining a clear hierarchy between headings, controls, and supporting information.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Selected color swatch and main product image",
+            "rationale": "The black swatch has the strongest selection indicator, while the main image displays a white or cream shoe. These conflicting visual states make the currently selected color unclear.",
+            "improvement_suggestion": "Ensure the main product image matches the visibly selected swatch, and add an explicit color name such as “Color: Black” beside the selection.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Product image gallery",
+            "rationale": "One gallery image shows a black high-top shoe, while the product is presented elsewhere as a white low-top. The substantially different silhouette and styling make it unclear whether all images represent the same product.",
+            "improvement_suggestion": "Use only images of the listed product and selected variant, keeping the silhouette, materials, and color consistent across the gallery.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Color selection swatches",
+            "rationale": "The color options are represented only by small circles without visible color names. Users must interpret subtle colors visually and remember which swatch represents which option.",
+            "improvement_suggestion": "Display a persistent text label for the selected color and provide visible names for each swatch.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Customer review star ratings",
+            "rationale": "The summary states “4.8 out of 5,” but the adjacent stars appear as unfilled outlines. The review cards use the same outlined treatment, so the conventional filled-versus-empty rating distinction is unclear.",
+            "improvement_suggestion": "Use clearly filled, partially filled, and empty stars that correspond to the numerical rating, and provide numerical ratings on individual reviews where appropriate.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H10 — Help and Documentation",
+            "interface_element": "Size Guide near the size selector",
+            "rationale": "The size guide is extremely small and faint relative to the surrounding purchase controls, making important sizing assistance difficult to notice.",
+            "improvement_suggestion": "Increase the size, contrast, and prominence of the size-guide label and position it clearly beside the size-selection heading.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      }
+    },
+    "03": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Item prices and the Order Summary subtotal",
+            "rationale": "The displayed item prices total $1,625.00, while the subtotal is $1,810.00. Even accounting for the tote quantity, the visible figures still do not reconcile, so the cart does not clearly communicate how the amount due was calculated.",
+            "improvement_suggestion": "Show unit prices and line totals separately, and ensure that their sum exactly matches the subtotal.",
+            "severity": 4
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Cart icon badge and Order Summary item count",
+            "rationale": "The cart badge shows 3 while the summary states “4 items.” Although there are three product types and four total units, the two unlabeled counting conventions appear contradictory.",
+            "improvement_suggestion": "Use the same counting convention in both locations, or explicitly distinguish “3 products” from “4 units.”",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H5 — Error Prevention",
+            "interface_element": "Order Summary total and shipping row",
+            "rationale": "The interface presents $1,810.00 as “Total” even though shipping is still “Calculated at next step.” This can lead users to mistake an incomplete amount for the final charge before proceeding.",
+            "improvement_suggestion": "Label it “Estimated total before shipping” and state clearly that the final amount may change, or defer the final-total label until shipping is included.",
+            "severity": 3
+          }
+        ],
+        "error": null
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Cart line-item prices and order subtotal",
+            "rationale": "The displayed prices and quantities do not reconcile with the $1,810.00 subtotal. Treating the listed prices as unit prices yields $1,805.00, while treating them as line totals yields $1,625.00. This makes the amount charged appear internally inconsistent.",
+            "improvement_suggestion": "Correct the subtotal calculation and clearly label each displayed amount as a unit price or line total. Consider showing a line total for every product.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Cart badge and item count",
+            "rationale": "The cart badge displays 3, while the order summary states “4 items” and the visible quantities total four. The interface does not explain whether the badge represents products or total units.",
+            "improvement_suggestion": "Use the same counting convention throughout the interface, or explicitly distinguish “3 products” from “4 total units.”",
+            "severity": 2
+          }
+        ],
+        "error": null
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Order Summary subtotal and total",
+            "rationale": "The displayed product prices do not reconcile with the $1,810.00 subtotal. Using the visible quantities, the items total $1,805.00 ($295 + $1,150 + 2 × $180), so the summary presents inaccurate cart status.",
+            "improvement_suggestion": "Recalculate the subtotal from the current quantities and prices, and ensure the total updates consistently. If an additional charge applies, display it as a separate labeled line item.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Cart badge in the header and item count in the Order Summary",
+            "rationale": "The header cart badge shows 3, while the Order Summary states 4 items and the visible quantities also total 4. These conflicting counts make the cart state unclear.",
+            "improvement_suggestion": "Use one synchronized item-count rule across the header badge, cart contents, and order summary.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Prices shown on individual cart-item cards",
+            "rationale": "The interface does not indicate whether each displayed price is a unit price or the line total. This is especially ambiguous for the tote with quantity 2, making it difficult to verify the subtotal without performing calculations and interpreting the pricing convention.",
+            "improvement_suggestion": "Label unit prices and show an explicit line total for each product, particularly when quantity exceeds one.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      }
+    },
+    "04": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Navigation labels, filter text, collection descriptions, banner subtitle, and footer content",
+            "rationale": "Much of the supporting text is extremely small and rendered with thin, low-contrast styling. This weakens the visual hierarchy and makes important content difficult to scan and read.",
+            "improvement_suggestion": "Increase minimum font sizes, strengthen text contrast and weight, and use more generous line spacing while preserving clear hierarchy between headings and supporting copy.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H5 — Error Prevention",
+            "interface_element": "Skin-type checkboxes in the left filter panel",
+            "rationale": "The visible checkbox controls are very small and closely spaced, making accurate selection more difficult and increasing the chance of choosing the wrong option.",
+            "improvement_suggestion": "Enlarge the visible checkboxes and increase vertical spacing between filter options to provide clearer, more forgiving selection targets.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Large empty area between the essential-oils banner and the footer",
+            "rationale": "The excessive unused vertical space separates the footer from the preceding content and lengthens the page without adding information or structure.",
+            "improvement_suggestion": "Reduce the vertical gap or use a clearly defined section transition so the footer remains visually connected to the page content.",
+            "severity": 1
+          }
+        ],
+        "error": null
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Underlined “Skin” item in the primary navigation",
+            "rationale": "The navigation visually identifies “Skin” as the current location, while the page presents a broader collections view spanning face, body, hair, and bath categories. These conflicting cues make the user’s current section unclear.",
+            "improvement_suggestion": "Ensure the highlighted navigation item accurately corresponds to the displayed page, or add a clearly labeled Collections item or breadcrumb.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Icon-only controls in the header and footer",
+            "rationale": "The shopping, account, and social controls are represented only by small outline icons. Some icons, particularly those in the footer, are difficult to identify without labels.",
+            "improvement_suggestion": "Add visible text labels where space permits and increase icon size and visual clarity.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Small secondary text throughout the filter panel, collection descriptions, navigation, and footer",
+            "rationale": "Several labels and descriptions use very small, thin type with subdued contrast against the light background, making relevant information difficult to scan and read.",
+            "improvement_suggestion": "Increase the minimum font size and weight, strengthen text contrast, and reserve very small typography for nonessential information only.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Small descriptive, navigation, filter, and footer text throughout the page",
+            "rationale": "Several text elements are rendered at a very small size, particularly the navigation, product descriptions, filter labels, and footer content. This reduces readability and weakens the visual hierarchy.",
+            "improvement_suggestion": "Increase the base font size and line height, especially for secondary copy and navigation. Maintain sufficient contrast while using size and weight to establish a clearer hierarchy.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H5 — Error Prevention",
+            "interface_element": "Skin-type checkboxes in the left filter panel",
+            "rationale": "The checkbox controls and their apparent selection areas are very small, making them difficult to target accurately and increasing the likelihood of selecting the wrong option.",
+            "improvement_suggestion": "Enlarge each checkbox and make the entire associated label row part of the visible target area, with adequate spacing between options.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Unlabeled icon-only controls in the header and social-media icons in the footer",
+            "rationale": "These controls rely entirely on small symbols without visible text labels. Their meaning may not be immediately recognizable, particularly because of their small size and low visual prominence.",
+            "improvement_suggestion": "Add concise visible labels where space allows, or increase icon size and clarity while pairing less familiar icons with text.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Large empty vertical area between the essential-oils promotional panel and the footer",
+            "rationale": "The excessive unused space separates the main content from the footer and unnecessarily extends the page without adding information or structure.",
+            "improvement_suggestion": "Reduce the vertical margin or padding before the footer so the page ends more cohesively while retaining sufficient breathing room.",
+            "severity": 1
+          }
+        ],
+        "error": null
+      }
+    },
+    "05": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Small, low-contrast text in the hero panel, collection descriptions, ritual instructions, newsletter area, and footer",
+            "rationale": "Important supporting information is rendered in very small type with muted colors. The strong emphasis on imagery and whitespace reduces the visual prominence and readability of relevant content.",
+            "improvement_suggestion": "Increase body-text size and contrast, especially for descriptions, instructions, footer links, and the hero copy. Preserve whitespace while giving essential text greater visual weight.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Unlabeled utility icons at the upper-right of the header",
+            "rationale": "The small bag and profile-like symbols have no visible text labels, requiring users to interpret their meaning from the icons alone.",
+            "improvement_suggestion": "Add concise visible labels or otherwise make the icons larger and more visually distinct so their purposes are immediately recognizable.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Newsletter email field near the “INSCREVER-SE” button",
+            "rationale": "The field relies on faint placeholder text as its only visible identification and has little contrast with the surrounding background, making its purpose and boundary less readily recognizable.",
+            "improvement_suggestion": "Provide a persistent visible label such as “Email” and increase the field boundary and text contrast.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Three collection cards under “Coleções em Destaque”",
+            "rationale": "The middle card is vertically offset from the other two, causing its image, title, and description to fall on different baselines. This weakens the consistency and scanability of an otherwise equivalent set of category options.",
+            "improvement_suggestion": "Align all three card images and their associated titles and descriptions to consistent horizontal baselines, unless the offset conveys a clearly indicated difference.",
+            "severity": 1
+          }
+        ],
+        "error": null
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Small secondary text across the hero, collection descriptions, ritual section, navigation, and footer",
+            "rationale": "Much of the supporting text is rendered in very small, faint type. This weakens readability and makes important information difficult to distinguish from decorative content.",
+            "improvement_suggestion": "Increase the minimum font size and text contrast, particularly for descriptions, navigation links, and footer content. Reserve very small type for nonessential metadata only.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Newsletter email field",
+            "rationale": "The field has no visible label outside the input; its purpose is communicated only through faint text inside the field, making the expected information less immediately identifiable.",
+            "improvement_suggestion": "Add a persistent visible label such as “E-mail” above or beside the field, and increase the contrast of the supporting text.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Product cards in the “Coleções em Destaque” section",
+            "rationale": "The middle card is vertically offset from the other cards, and the card captions do not share a common baseline. This disrupts the visual pattern and makes the three equivalent categories harder to scan as a set.",
+            "improvement_suggestion": "Align cards consistently at the top and place category names and descriptions on shared horizontal baselines, using uniform image dimensions and spacing.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "“VER TODOS” collection action and header utility icons",
+            "rationale": "Key navigation actions have very low visual prominence because they are extremely small and, in the header, represented only by tiny icons. Users may overlook available actions when scanning the page.",
+            "improvement_suggestion": "Increase the size and contrast of these controls and provide visible text labels or clearer visual treatment for important utility actions.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Small descriptive text, navigation links, collection captions, and footer content throughout the page",
+            "rationale": "Much of the supporting text is extremely small and faint against light or image-based backgrounds, reducing visual clarity and making important content difficult to scan or read.",
+            "improvement_suggestion": "Increase font sizes and contrast for navigation, body copy, captions, and footer links. Ensure text over imagery has a sufficiently opaque, high-contrast background.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Newsletter email field near “Comprometidos com a Terra”",
+            "rationale": "The field uses only faint placeholder text to communicate its purpose and has no visible persistent label, making the expected input less immediately recognizable.",
+            "improvement_suggestion": "Add a visible label such as “E-mail” above or beside the field, while retaining optional example text inside it.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Primary navigation in the page header",
+            "rationale": "No navigation item is visually identified as the current page or section, so the interface provides little indication of the user's present location within the site.",
+            "improvement_suggestion": "Use a clear active-page treatment, such as stronger text weight, an underline, or a contrasting color, and include a recognizable home item if appropriate.",
+            "severity": 1
+          }
+        ],
+        "error": null
+      }
+    },
+    "06": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Body copy, section labels, testimonial attribution, card descriptions, and footer text throughout the page",
+            "rationale": "Much of the supporting text is extremely small and rendered in faint gray or beige tones. This weakens visual hierarchy and makes relevant information difficult to read against the light backgrounds.",
+            "improvement_suggestion": "Increase the base font size and line height, strengthen text contrast, and reserve very small typography only for nonessential metadata.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H7 — Flexibility and Efficiency of Use",
+            "interface_element": "Header navigation links and search, account, and shopping-bag controls",
+            "rationale": "The visible navigation and utility controls are very small and closely spaced within the narrow layout, creating difficult-to-target control areas and making primary navigation inefficient.",
+            "improvement_suggestion": "Use a responsive header with larger control areas, greater spacing, and a compact navigation pattern suitable for the available width.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Navigation, section descriptions, feature cards, lifecycle cards, CTA, and footer text",
+            "rationale": "Much of the supporting text is rendered at a very small size, and several labels use low-contrast gray against an off-white background. This makes important content difficult to scan and read at the displayed mobile width.",
+            "improvement_suggestion": "Increase body and navigation font sizes, strengthen text contrast, and establish a responsive typography scale that keeps essential content legible without zooming.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H5 — Error Prevention",
+            "interface_element": "Header navigation links and utility icons",
+            "rationale": "The navigation links and icons are visually tiny and positioned close together, making individual controls difficult to distinguish and increasing the likelihood of selecting the wrong item on a narrow screen.",
+            "improvement_suggestion": "Use larger, well-spaced touch targets and consolidate the primary navigation into a clearly labeled mobile menu at narrow viewport widths.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Quotation marker above the testimonial",
+            "rationale": "The testimonial is preceded by a visible “99,” which does not resemble a conventional quotation mark and can be mistaken for an unexplained number.",
+            "improvement_suggestion": "Replace the marker with a recognizable quotation-mark icon or remove it if it adds no necessary meaning.",
+            "severity": 1
+          }
+        ],
+        "error": null
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Small, low-contrast typography across section descriptions, metadata, feature cards, navigation, and footer content",
+            "rationale": "Much of the supporting text is rendered extremely small and in faint gray tones against light backgrounds. This weakens the visual hierarchy and makes important product, process, and contact information difficult to scan or read at the displayed viewport size.",
+            "improvement_suggestion": "Increase body and navigation font sizes, use darker text colors with stronger contrast, add slightly more line spacing, and reserve very small type only for genuinely secondary information.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Unlabeled utility icons in the upper-right header",
+            "rationale": "The small search, account, and shopping-related icons rely entirely on users recognizing their symbols. Their size and lack of visible labels make their purposes less immediately identifiable.",
+            "improvement_suggestion": "Increase the icon size and provide short visible labels where space permits, or otherwise add persistent descriptive text adjacent to the controls.",
+            "severity": 1
+          }
+        ],
+        "error": null
+      }
+    },
+    "07": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "The heart, shopping bag, and account controls in the top-right header are represented only by icons.",
+            "rationale": "Without persistent text labels, users must recognize and remember each icon’s meaning. The heart and bag symbols may be interpreted differently across interfaces.",
+            "improvement_suggestion": "Add concise visible labels to the icons, or use icon-and-text controls where header space permits.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H7 — Flexibility and Efficiency of Use",
+            "interface_element": "The catalog header provides category filters and sorting but no visible product search control.",
+            "rationale": "Users looking for a specific product cannot directly search for it and must instead browse categories or load additional products.",
+            "improvement_suggestion": "Provide a clearly visible search control in the main header or catalog toolbar.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Small product-series labels beneath the product names and several footer links use very low-contrast gray or brown text against a near-black background.",
+            "rationale": "The weak contrast makes supporting information difficult to read and undermines the visual hierarchy, particularly for the product metadata.",
+            "improvement_suggestion": "Increase text contrast and, where necessary, font size or weight while retaining the dark visual theme.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Hero heading and call-to-action button",
+            "rationale": "The hero promotes “The Heritage Collection,” but its primary button says “Discover The Atelier.” The conflicting concepts make the button’s purpose and relationship to the featured collection unclear.",
+            "improvement_suggestion": "Use a call-to-action that clearly corresponds to the hero content, such as “Explore the Heritage Collection,” or revise the heading so both elements refer to the Atelier.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Product metadata and footer navigation",
+            "rationale": "Secondary product labels and several footer links use very muted gray or brown text against a near-black background. Their low contrast makes relevant information difficult to read and weakens the visual hierarchy.",
+            "improvement_suggestion": "Increase the text-to-background contrast while retaining a subtler style than primary content, and verify contrast against accessibility guidelines.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Hero section headline “The Heritage Collection” and button “Discover The Atelier”",
+            "rationale": "The call to action does not correspond to the collection promoted by the headline, while “Atelier” is also presented as a separate top-level navigation destination. This makes the button’s purpose ambiguous.",
+            "improvement_suggestion": "Use a collection-specific label such as “Shop the Heritage Collection,” or revise the surrounding content so the button and headline clearly refer to the same destination.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Product grid and “Load More” button",
+            "rationale": "The interface does not show the total number of products, the number currently displayed, or how many additional products are available. Users therefore cannot assess their progress through the collection.",
+            "improvement_suggestion": "Display a status such as “Showing 4 of 24 products” near the grid or Load More control.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Star rows beneath product prices",
+            "rationale": "The stars are displayed without a numeric rating, review count, or explanatory label, making it difficult to determine whether they represent customer ratings, editorial scores, or decoration.",
+            "improvement_suggestion": "Add a numeric value and review count, such as “4.8 (126 reviews),” alongside the stars.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Product category labels and footer navigation text",
+            "rationale": "Several secondary text elements use very low-contrast brown or gray text against a near-black background. This weak visual presentation makes relevant product and navigation information difficult to read.",
+            "improvement_suggestion": "Increase text-to-background contrast and use a brighter neutral or gold tone that preserves the visual style while improving legibility.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      }
+    },
+    "08": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Selected product-image thumbnail and the large product image",
+            "rationale": "The gold outline marks the first thumbnail as selected, but that thumbnail depicts a different image from the gown shown in the large image. These conflicting visual states make it unclear which gallery item is currently active.",
+            "improvement_suggestion": "Apply the selected outline to the thumbnail that matches the large image, and keep the thumbnail selection synchronized with the displayed image.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Color swatches beneath “COLOR: MIDNIGHT NAVY”",
+            "rationale": "Only the selected color is identified by name. The other dark, visually similar swatches have no visible labels, so users cannot readily recognize what colors they represent.",
+            "improvement_suggestion": "Display a persistent text label for each swatch, or list the color names alongside the swatches while retaining the selected-color heading.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Selected product-gallery thumbnail and main product image",
+            "rationale": "The gold selection border marks a thumbnail depicting an interface-like graphic, while the main gallery displays the full gown. These conflicting visual states make the currently selected image unclear.",
+            "improvement_suggestion": "Ensure the highlighted thumbnail always visually corresponds to the main image, or use a clearly labeled control if the thumbnail represents a special viewing mode.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Product color swatches",
+            "rationale": "Only the selected color is identified by name. The other swatches have no visible labels, requiring users to infer or remember each color from small, dark circles.",
+            "improvement_suggestion": "Display a persistent name for every color option, either beside each swatch or directly beneath it, while retaining the selected-color label.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Small secondary text, including product benefits, breadcrumb, search placeholder, and footer content",
+            "rationale": "Several labels use very small, low-contrast text against the dark background, reducing legibility and weakening the visual hierarchy of potentially useful information.",
+            "improvement_suggestion": "Increase text size and contrast for secondary content while maintaining the existing visual style and hierarchy.",
+            "severity": 1
+          }
+        ],
+        "error": null
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Highlighted first thumbnail beneath the main product image",
+            "rationale": "The gold outline marks the first thumbnail as selected, but that thumbnail depicts a screen-like graphic rather than the gown shown in the main image. The visible selection indicator therefore conflicts with the displayed content.",
+            "improvement_suggestion": "Ensure the highlighted thumbnail always matches the main image, or highlight the thumbnail that actually represents the currently displayed gown image.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Three circular color swatches under “COLOR: MIDNIGHT NAVY”",
+            "rationale": "Only the currently selected color is named. The other very dark swatches have no visible labels, requiring users to infer or remember what colors they represent.",
+            "improvement_suggestion": "Display a persistent color name beside or beneath every swatch, while retaining a clear selected-state indicator.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Small, low-contrast secondary text, including product benefits, footer links, copyright text, and the crossed-out original price",
+            "rationale": "Several text elements are rendered at very small sizes with muted colors against the dark background, reducing legibility and weakening the visual hierarchy.",
+            "improvement_suggestion": "Increase the font size and contrast of secondary text while preserving clear hierarchy through spacing, weight, and restrained color differences.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      }
+    },
+    "09": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "The four small, nearly invisible symbols beneath the Checkout button",
+            "rationale": "The symbols cannot be readily identified against the dark background, so their meaning or represented payment options is not recognizable.",
+            "improvement_suggestion": "Display the symbols at a legible size and contrast, and add a short label such as “Accepted payment methods” if they represent payment options.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Muted secondary text across product variants, trust indicators, and footer navigation",
+            "rationale": "Several labels use very small, low-contrast gray text on a dark background, reducing readability and weakening the visual hierarchy.",
+            "improvement_suggestion": "Increase text size and contrast for secondary information while preserving a clear distinction from primary content.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H5 — Error Prevention",
+            "interface_element": "Compact quantity steppers and adjacent trash-can controls for each cart item",
+            "rationale": "The minus, plus, and delete controls are small and closely grouped, making the intended action harder to target accurately and increasing the risk of selecting the wrong control.",
+            "improvement_suggestion": "Enlarge the controls and their spacing, and give the remove action greater visual separation from quantity adjustment.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Quantity controls for each cart item",
+            "rationale": "The compact minus–number–plus control is not labeled as quantity, and the value is formatted as “01.” Users must infer the control’s purpose from its appearance.",
+            "improvement_suggestion": "Add a visible “Quantity” or “Qty” label and display conventional values such as “1” without a leading zero.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H5 — Error Prevention",
+            "interface_element": "Quantity adjustment and remove-item controls",
+            "rationale": "The minus, plus, and trash controls are small and positioned in the same compact area, making unintended quantity changes or item removal easier.",
+            "improvement_suggestion": "Increase the controls’ target sizes and spacing, and distinguish the destructive remove action more clearly from quantity adjustment.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Payment indicators beneath the Checkout button",
+            "rationale": "The four payment indicators are extremely small and have almost no contrast against the dark background, so their meaning or supported payment methods cannot be recognized.",
+            "improvement_suggestion": "Display recognizable payment logos at a legible size with sufficient contrast, or remove the indicators if they convey no useful information.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Shipping Progress bar",
+            "rationale": "The bar shows an amount remaining for free shipping but does not display the target threshold, current qualifying amount, or a percentage. The visual fill therefore does not communicate the cart's exact progress clearly.",
+            "improvement_suggestion": "Display explicit values such as “$2,750 of $3,000” or “92% complete,” and ensure the bar fill accurately reflects those values.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Payment-method symbols below the Checkout button",
+            "rationale": "The symbols are extremely small and nearly indistinguishable against the dark background, so users cannot readily recognize which payment methods are represented.",
+            "improvement_suggestion": "Render recognizable payment logos at a legible size with sufficient contrast, or supplement them with visible payment-method names.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Trust badges and supporting text below the cart items",
+            "rationale": "The icons and labels for authenticity, secure payment, and tracked shipping use small, low-contrast styling that makes this supporting information difficult to identify at a glance.",
+            "improvement_suggestion": "Increase text and icon size and provide stronger foreground-to-background contrast while retaining their secondary visual hierarchy.",
+            "severity": 1
+          }
+        ],
+        "error": null
+      }
+    },
+    "10": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Primary navigation and product title",
+            "rationale": "“Collections” is visually marked as the active navigation item, while the product is titled “CHRONO-01 ARCHIVE” and a separate “Archive” navigation option is available. These conflicting cues make the current section unclear.",
+            "improvement_suggestion": "Mark “Archive” as active when displaying an archived product, or revise the product categorization and title so they align with the active section.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Product image thumbnail gallery",
+            "rationale": "None of the three thumbnails has a clearly visible selected state, so users cannot readily identify which thumbnail corresponds to the displayed main image.",
+            "improvement_suggestion": "Add a persistent, high-contrast border, background, or other indicator to the currently selected thumbnail.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Product image thumbnails beside the main watch image",
+            "rationale": "Two thumbnails appear to depict headphones and a plant rather than the watch. These visibly unrelated images compete with relevant product imagery and make the gallery appear inconsistent.",
+            "improvement_suggestion": "Replace unrelated thumbnails with accurate views of the watch, such as alternate angles, detail shots, or an on-wrist image.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Purchase panel containing price, stock, quantity, and purchase buttons",
+            "rationale": "The purchase panel does not display the product name. The name appears only farther down the page, requiring users to visually associate or remember which product the purchase controls apply to.",
+            "improvement_suggestion": "Display “Chrono-01 Archive” prominently in the purchase panel near the price and stock status.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "“Secure checkout” row and payment-related icons",
+            "rationale": "The two small icons are not labeled, making their meaning difficult to recognize without prior knowledge.",
+            "improvement_suggestion": "Add visible labels or recognizable payment-method marks that clearly explain what the icons represent.",
+            "severity": 1
+          }
+        ],
+        "error": null
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Product image thumbnail gallery",
+            "rationale": "None of the three thumbnails has a clearly visible selected state, so the gallery does not indicate which thumbnail corresponds to the large displayed image.",
+            "improvement_suggestion": "Apply a prominent border, background, or selection marker to the active thumbnail.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Product image thumbnails",
+            "rationale": "The thumbnails are very small, making their contents difficult to distinguish and reducing their usefulness for recognizing available product views.",
+            "improvement_suggestion": "Increase thumbnail size and spacing while retaining clear previews of each available image.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Product title and purchase-information layout",
+            "rationale": "The product name is placed far below the main image while the price and purchase controls appear in a separate upper-right panel. This weakens the visual relationship between the product identity and its primary purchasing information.",
+            "improvement_suggestion": "Place the product name near the price and purchase controls, with supplementary description and specifications below the main product area.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Specifications and secondary informational text",
+            "rationale": "Several labels and values use very small text, making important product details harder to scan and read despite the ample available space.",
+            "improvement_suggestion": "Increase the font size and line spacing of specifications and supporting details, and strengthen contrast where necessary.",
+            "severity": 1
+          }
+        ],
+        "error": null
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Product image gallery thumbnails",
+            "rationale": "Two thumbnails depict headphones and a plant while the main product is a wristwatch. These unrelated images make the gallery appear inconsistent with the product being presented.",
+            "improvement_suggestion": "Replace unrelated thumbnails with additional views of the watch, such as side, strap, case-back, and detail images.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Product image gallery thumbnails and main image",
+            "rationale": "None of the thumbnails has a visible selected-state indicator, so the gallery does not clearly identify which thumbnail corresponds to the displayed main image.",
+            "improvement_suggestion": "Give the active thumbnail a persistent border, highlight, or other visually distinct selected state.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Icons beside the “SECURE CHECKOUT” label",
+            "rationale": "The two small icons have no visible labels, requiring users to infer whether they represent payment methods, security features, or another checkout function.",
+            "improvement_suggestion": "Add concise text labels or recognizable payment-method marks that clearly communicate what each icon represents.",
+            "severity": 1
+          }
+        ],
+        "error": null
+      }
+    },
+    "11": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Shopping-cart icon in the header",
+            "rationale": "The cart icon does not display the current item count, even though the page confirms that the shopping bag contains two items. This makes the cart status less visible in the persistent navigation.",
+            "improvement_suggestion": "Add a clearly visible numeric badge to the cart icon and keep it consistent with the shopping-bag count.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H3 — User Control and Freedom",
+            "interface_element": "Actions available for products in the Shopping Bag",
+            "rationale": "Bag items provide quantity controls and a destructive Remove action, but no visible option to move an item into the existing Saved For Later section. Users are not given an obvious non-destructive way to postpone a purchase.",
+            "improvement_suggestion": "Add a clearly labeled “Save for later” action beside each item, providing a counterpart to the “Move to bag” action in the saved section.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Large empty area between the shopping-bag items and the Saved For Later section",
+            "rationale": "The layout leaves substantial unused vertical space below the bag items, forcing the saved products farther down the page and reducing information density.",
+            "improvement_suggestion": "Use a layout that allows the Saved For Later section to begin closer to the bag items, or otherwise reduce the unnecessary vertical gap.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Product attributes, saved-item details, assurance text, and footer links",
+            "rationale": "Several supporting labels use very small, light, widely spaced text. This weakens readability and makes useful information such as product variants and checkout assurances harder to scan.",
+            "improvement_suggestion": "Increase the font size and contrast of secondary text while retaining a clear visual hierarchy.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Saved-for-later product details, cart metadata, checkout assurances, and footer links",
+            "rationale": "Several secondary labels use very small, low-contrast text, making product variants, prices, reassurance information, and footer links difficult to scan and read.",
+            "improvement_suggestion": "Increase the font size and contrast of secondary text while preserving a clear visual hierarchy.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Icon-only wishlist, account, and shopping-bag controls in the header",
+            "rationale": "These controls have no visible text labels, so users must identify their purpose from the symbols alone. The account icon in particular may be less immediately recognizable.",
+            "improvement_suggestion": "Add concise visible labels or otherwise pair each icon with persistent descriptive text while retaining the icons.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Large empty area between the shopping-bag items and the “Saved For Later” section",
+            "rationale": "The excessive unused vertical space separates related shopping content, increases page length, and makes the layout feel visually unbalanced.",
+            "improvement_suggestion": "Reduce the section height or spacing so that “Saved For Later” follows the bag content more closely while preserving adequate separation.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Small, low-emphasis secondary text across product details, saved-item information, checkout reassurance, and footer links",
+            "rationale": "Several useful details are displayed at a very small size with light visual weight, making them harder to scan and read than the surrounding content.",
+            "improvement_suggestion": "Increase the font size and contrast of secondary information, especially product variants, saved-item prices, checkout reassurance, and footer links.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      }
+    },
+    "12": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Product cards in the search-results grid",
+            "rationale": "The cards show product information but no visible action such as “View details” or “Add to cart.” Users must infer which part of each card provides the next step.",
+            "improvement_suggestion": "Add a clearly labeled primary action to each product card, such as “View product” or “Add to cart.”",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Colorway filter swatches",
+            "rationale": "The color options are represented only by small colored circles without visible names. Similar neutral shades are difficult to distinguish, requiring users to identify and remember colors from appearance alone.",
+            "improvement_suggestion": "Display a visible color name beside each swatch or provide a compact labeled list of color options.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Recently Viewed product thumbnails",
+            "rationale": "The thumbnails have no visible product names or other identifying details, so users must recognize each item solely from its image.",
+            "improvement_suggestion": "Add concise product names beneath or beside the recently viewed thumbnails.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Product badges and fulfillment labels, particularly “INSURED”",
+            "rationale": "The same term, “INSURED,” appears both as a dark badge over one product image and as a green status label beside another product’s price. Using the same label in visually and contextually different roles makes its meaning ambiguous.",
+            "improvement_suggestion": "Define separate, consistently styled categories for product attributes and fulfillment statuses, and use more specific labels where their meanings differ.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Product-card metadata and technical descriptions",
+            "rationale": "Each card presents numerous lines of very small, low-contrast metadata, including SKU, weight, materials, technical specifications, badges, ratings, and fulfillment status. This density makes the primary information—product name, image, and price—harder to scan.",
+            "improvement_suggestion": "Keep cards focused on essential comparison information and move detailed technical specifications to the product-detail view. Increase the size and contrast of any metadata retained.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Exclusive Drops form in the sidebar and Newsletter form in the footer",
+            "rationale": "Two email-subscription forms are visible on the same page, creating redundant content and adding visual competition to the product-browsing task.",
+            "improvement_suggestion": "Use one clearly presented subscription form in a consistent location, preferably the footer.",
+            "severity": 1
+          }
+        ],
+        "error": null
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Result count and selected Essentials category count",
+            "rationale": "The page reports “124 items filtered” while the visibly selected Essentials category shows a count of 48. These conflicting indicators make the current result state unclear.",
+            "improvement_suggestion": "Synchronize the displayed counts or clearly distinguish category totals from the number of results currently shown.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Product fulfillment and status indicators",
+            "rationale": "The same position on product cards contains visibly different kinds of information, including shipping speed, availability, pickup method, and insurance. This makes the cards harder to compare consistently.",
+            "improvement_suggestion": "Use separate, consistently labeled locations for availability, fulfillment method, shipping speed, and product attributes.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Colorway filter swatches",
+            "rationale": "The color options are represented only by small colored circles without persistent text labels. Similar dark and neutral choices are difficult to identify or distinguish from the visible interface alone.",
+            "improvement_suggestion": "Add visible color names beside the swatches and provide a clearer selected-state indicator.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Product-card metadata and technical descriptions",
+            "rationale": "Each card presents multiple lines of very small, low-contrast metadata, badges, fulfillment information, and technical specifications. The density weakens the hierarchy of essential information such as product name and price.",
+            "improvement_suggestion": "Increase text size and contrast, strengthen hierarchy, and limit listing cards to the most decision-relevant details.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Site branding in the header and copyright footer",
+            "rationale": "The prominent site brand is “MODERN,” while the copyright line identifies “ARKT MARKETPLACE.” The conflicting identities reduce visual and brand consistency.",
+            "improvement_suggestion": "Use the same brand identity throughout the header, footer, and copyright information, or visibly explain the relationship between the identities.",
+            "severity": 1
+          }
+        ],
+        "error": null
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Selected “Essentials” category count and Search Results count",
+            "rationale": "The selected category shows 48 items, while the adjacent results heading states “124 items filtered.” These simultaneously visible counts appear to describe the same current result set but conflict, making the result total difficult to interpret.",
+            "improvement_suggestion": "Ensure the selected category count and results total use the same counting logic, or explicitly label what each number represents.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Colorway filter represented only by unlabeled circular swatches",
+            "rationale": "Users must identify and remember each color from small visual samples without visible color names. Similar dark and neutral swatches may be difficult to distinguish reliably.",
+            "improvement_suggestion": "Add visible color names beside the swatches or include a compact legend identifying each option.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Green status labels on product cards",
+            "rationale": "The same visual treatment is used for different concepts, including “FAST SHIPPING,” “READY TO SHIP,” “LOCAL PICKUP,” “EXPRESS SHIP,” “INSURED,” and “READY.” Mixing fulfillment methods, availability, and insurance under one style makes the labels' meaning inconsistent.",
+            "improvement_suggestion": "Separate availability, fulfillment, and product-benefit information into consistently labeled fields with distinct visual treatments.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Product cards and duplicated email-signup areas",
+            "rationale": "Each card contains several lines of very small SKU, weight, technical, badge, rating, price, and fulfillment information, creating a dense catalog that competes with core comparison details. The sidebar “Exclusive Drops” email form also duplicates the footer newsletter form.",
+            "improvement_suggestion": "Prioritize product name, price, image, rating, and key availability information in the grid; move detailed specifications to product pages and consolidate the repeated email signup.",
+            "severity": 2
+          }
+        ],
+        "error": null
+      }
+    }
+  }
+}

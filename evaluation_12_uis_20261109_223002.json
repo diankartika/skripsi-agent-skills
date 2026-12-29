@@ -1,0 +1,1040 @@
+{
+  "batch": "12_uis",
+  "timestamp": "20261109_223002",
+  "model": "gemini-3.6-flash",
+  "total_uis": 12,
+  "results": {
+    "01": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Top navigation bar (hamburger menu icon with text links)",
+            "rationale": "The navigation bar features a hamburger menu icon alongside visible text menu links ('New Arrivals', 'Best Sellers', 'Categories'). Displaying a collapsed menu icon next to expanded text links violates desktop navigation standards and creates redundant layout patterns.",
+            "improvement_suggestion": "Remove the hamburger menu icon on desktop screen sizes where top-level links are already exposed.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Footer payment method labels",
+            "rationale": " accepted payment methods ('Visa', 'Mastercard', 'Apple Pay') are rendered as plain text strings rather than standard recognized payment brand logos, requiring reading rather than instant visual recognition.",
+            "improvement_suggestion": "Replace plain text labels with standard recognizable payment gateway icons.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H7 — Flexibility and Efficiency of Use",
+            "interface_element": "Featured Pieces product grid",
+            "rationale": "Product items in the 'Featured Pieces' section lack direct action controls like 'Add to Cart' or 'Quick View'. Users are forced to navigate away to a full product page to take any action.",
+            "improvement_suggestion": "Include action controls such as 'Add to Bag' or a 'Quick View' button on product cards to enable faster purchasing tasks.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H2 — Match Between the System and the Real World",
+            "interface_element": "Footer icon row",
+            "rationale": "The footer utilizes generic icons (a web globe, camera, and generic share node icon) instead of standard recognized platform icons for social networks.",
+            "improvement_suggestion": "Use standard, recognizable brand logos for specific social media links (e.g., Instagram, Twitter/X).",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Top navigation bar (hamburger menu icon with text links)\",\n    \"rationale\": \"The navigation bar features a hamburger menu icon alongside visible text menu links ('New Arrivals', 'Best Sellers', 'Categories'). Displaying a collapsed menu icon next to expanded text links violates desktop navigation standards and creates redundant layout patterns.\",\n    \"improvement_suggestion\": \"Remove the hamburger menu icon on desktop screen sizes where top-level links are already exposed.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Footer payment method labels\",\n    \"rationale\": \" accepted payment methods ('Visa', 'Mastercard', 'Apple Pay') are rendered as plain text strings rather than standard recognized payment brand logos, requiring reading rather than instant visual recognition.\",\n    \"improvement_suggestion\": \"Replace plain text labels with standard recognizable payment gateway icons.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H7 — Flexibility and Efficiency of Use\",\n    \"interface_element\": \"Featured Pieces product grid\",\n    \"rationale\": \"Product items in the 'Featured Pieces' section lack direct action controls like 'Add to Cart' or 'Quick View'. Users are forced to navigate away to a full product page to take any action.\",\n    \"improvement_suggestion\": \"Include action controls such as 'Add to Bag' or a 'Quick View' button on product cards to enable faster purchasing tasks.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H2 — Match Between the System and the Real World\",\n    \"interface_element\": \"Footer icon row\",\n    \"rationale\": \"The footer utilizes generic icons (a web globe, camera, and generic share node icon) instead of standard recognized platform icons for social networks.\",\n    \"improvement_suggestion\": \"Use standard, recognizable brand logos for specific social media links (e.g., Instagram, Twitter/X).\",\n    \"severity\": 1\n  }\n]"
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Top navigation menu bar",
+            "rationale": "The top navigation displays a hamburger menu icon directly adjacent to visible navigation links ('New Arrivals', 'Best Sellers', 'Categories'), which violates standard web design conventions where hamburger menus represent collapsed navigation.",
+            "improvement_suggestion": "Remove the redundant hamburger menu icon on desktop layouts where navigation links are already explicitly listed.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Footer payment methods",
+            "rationale": "Payment methods ('Visa', 'Mastercard', 'Apple Pay') are presented as unstyled text labels instead of standard, recognizable visual logos.",
+            "improvement_suggestion": "Replace the text labels with official brand icons/logos for each supported payment method.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Top navigation menu bar\",\n    \"rationale\": \"The top navigation displays a hamburger menu icon directly adjacent to visible navigation links ('New Arrivals', 'Best Sellers', 'Categories'), which violates standard web design conventions where hamburger menus represent collapsed navigation.\",\n    \"improvement_suggestion\": \"Remove the redundant hamburger menu icon on desktop layouts where navigation links are already explicitly listed.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Footer payment methods\",\n    \"rationale\": \"Payment methods ('Visa', 'Mastercard', 'Apple Pay') are presented as unstyled text labels instead of standard, recognizable visual logos.\",\n    \"improvement_suggestion\": \"Replace the text labels with official brand icons/logos for each supported payment method.\",\n    \"severity\": 1\n  }\n]"
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Header navigation bar",
+            "rationale": "The header displays a hamburger menu icon directly adjacent to visible top-level navigation text links ('New Arrivals', 'Best Sellers', 'Categories'). Combining a collapsed drawer menu icon with expanded desktop links creates navigation redundancy and breaks standard web patterns.",
+            "improvement_suggestion": "Hide the hamburger icon on desktop layouts where primary navigation links are fully visible, using it only for responsive mobile viewports.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Product price labels in the 'Featured Pieces' section",
+            "rationale": "The price values ($450.00, $120.00, $890.00, $1,200.00) are styled in a light yellow-gold font against an off-white background. This low visual contrast makes reading product prices difficult for users.",
+            "improvement_suggestion": "Use a darker color with higher contrast (such as dark grey or black) for price text to ensure legibility.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H2 — Match Between the System and the Real World",
+            "interface_element": "Footer social/external links",
+            "rationale": "The footer features generic icons (a globe, a camera, and a node share icon) without labels instead of standard brand icons or explicit network names, making it unclear where each link leads.",
+            "improvement_suggestion": "Replace generic icons with recognizable social media platform logos or add text labels defining the destination.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Header navigation bar\",\n    \"rationale\": \"The header displays a hamburger menu icon directly adjacent to visible top-level navigation text links ('New Arrivals', 'Best Sellers', 'Categories'). Combining a collapsed drawer menu icon with expanded desktop links creates navigation redundancy and breaks standard web patterns.\",\n    \"improvement_suggestion\": \"Hide the hamburger icon on desktop layouts where primary navigation links are fully visible, using it only for responsive mobile viewports.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Product price labels in the 'Featured Pieces' section\",\n    \"rationale\": \"The price values ($450.00, $120.00, $890.00, $1,200.00) are styled in a light yellow-gold font against an off-white background. This low visual contrast makes reading product prices difficult for users.\",\n    \"improvement_suggestion\": \"Use a darker color with higher contrast (such as dark grey or black) for price text to ensure legibility.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H2 — Match Between the System and the Real World\",\n    \"interface_element\": \"Footer social/external links\",\n    \"rationale\": \"The footer features generic icons (a globe, a camera, and a node share icon) without labels instead of standard brand icons or explicit network names, making it unclear where each link leads.\",\n    \"improvement_suggestion\": \"Replace generic icons with recognizable social media platform logos or add text labels defining the destination.\",\n    \"severity\": 1\n  }\n]"
+      }
+    },
+    "02": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Customer Reviews star rating display",
+            "rationale": "The summary displays a high average rating of '4.8 out of 5' and positive text reviews, but all star icon representations (both the summary rating and individual review ratings) render as five empty star outlines rather than filled stars.",
+            "improvement_suggestion": "Update the star rating component so filled stars visually correspond to the numerical ratings provided.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Product gallery thumbnail image",
+            "rationale": "The gallery includes a thumbnail image showing a completely different shoe model (a black athletic sneaker with orange accents) that does not match the featured 'Signature Canvas Low-Top' white shoe.",
+            "improvement_suggestion": "Replace the mismatched image thumbnail with accurate photos of the selected product model.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Select Color swatches",
+            "rationale": "The main product photo displays an off-white/cream canvas shoe, but the available color swatches (black, grey, yellow) do not clearly indicate which swatch is selected or match the off-white color visible in the hero image.",
+            "improvement_suggestion": "Ensure the color swatches include the active product color and clearly mark the selected color swatch with a visible border or active indicator.",
+            "severity": 2
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Customer Reviews star rating display\",\n    \"rationale\": \"The summary displays a high average rating of '4.8 out of 5' and positive text reviews, but all star icon representations (both the summary rating and individual review ratings) render as five empty star outlines rather than filled stars.\",\n    \"improvement_suggestion\": \"Update the star rating component so filled stars visually correspond to the numerical ratings provided.\",\n    \"severity\": 3\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Product gallery thumbnail image\",\n    \"rationale\": \"The gallery includes a thumbnail image showing a completely different shoe model (a black athletic sneaker with orange accents) that does not match the featured 'Signature Canvas Low-Top' white shoe.\",\n    \"improvement_suggestion\": \"Replace the mismatched image thumbnail with accurate photos of the selected product model.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H1 — Visibility of System Status\",\n    \"interface_element\": \"Select Color swatches\",\n    \"rationale\": \"The main product photo displays an off-white/cream canvas shoe, but the available color swatches (black, grey, yellow) do not clearly indicate which swatch is selected or match the off-white color visible in the hero image.\",\n    \"improvement_suggestion\": \"Ensure the color swatches include the active product color and clearly mark the selected color swatch with a visible border or active indicator.\",\n    \"severity\": 2\n  }\n]"
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Customer review star ratings",
+            "rationale": "The overall rating is listed as '4.8 out of 5', yet the accompanying star icons show five completely empty stars. Additionally, individual positive customer reviews display five empty stars instead of filled stars.",
+            "improvement_suggestion": "Ensure star rating icons accurately display filled stars corresponding to the numerical review score.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Product image gallery",
+            "rationale": "The thumbnail gallery displays a photo of a completely different shoe model (a black high-top sneaker with an orange heel accent) alongside the white low-top canvas shoe, creating visual inconsistency and confusion.",
+            "improvement_suggestion": "Ensure all product gallery images display the correct product model from various angles and colorways.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Color selection swatches",
+            "rationale": "The visible color swatches (black, grey, yellow) do not include an option matching the off-white shoe shown in the main product image, and there is no text label stating the currently selected color name.",
+            "improvement_suggestion": "Provide a text label showing the currently selected color name and ensure the color swatch options match the product images displayed.",
+            "severity": 2
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Customer review star ratings\",\n    \"rationale\": \"The overall rating is listed as '4.8 out of 5', yet the accompanying star icons show five completely empty stars. Additionally, individual positive customer reviews display five empty stars instead of filled stars.\",\n    \"improvement_suggestion\": \"Ensure star rating icons accurately display filled stars corresponding to the numerical review score.\",\n    \"severity\": 3\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Product image gallery\",\n    \"rationale\": \"The thumbnail gallery displays a photo of a completely different shoe model (a black high-top sneaker with an orange heel accent) alongside the white low-top canvas shoe, creating visual inconsistency and confusion.\",\n    \"improvement_suggestion\": \"Ensure all product gallery images display the correct product model from various angles and colorways.\",\n    \"severity\": 3\n  },\n  {\n    \"violated_heuristic\": \"H1 — Visibility of System Status\",\n    \"interface_element\": \"Color selection swatches\",\n    \"rationale\": \"The visible color swatches (black, grey, yellow) do not include an option matching the off-white shoe shown in the main product image, and there is no text label stating the currently selected color name.\",\n    \"improvement_suggestion\": \"Provide a text label showing the currently selected color name and ensure the color swatch options match the product images displayed.\",\n    \"severity\": 2\n  }\n]"
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Customer Reviews rating stars",
+            "rationale": "The overall rating text displays '4.8 out of 5', and individual review quotes express high satisfaction, yet all star icons (both summary and individual review cards) are entirely unfilled (showing 0 filled stars). This creates a direct contradiction between numerical/textual feedback and visual representations.",
+            "improvement_suggestion": "Ensure star icons accurately reflect the quantitative rating values, filling 4.8 stars in the summary and 5 filled stars for individual 5-star reviews.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H5 — Error Prevention",
+            "interface_element": "Product image gallery",
+            "rationale": "The gallery for the 'Signature Canvas Low-Top' (a white sneaker) includes an image of an entirely different product (a black athletic mid-top shoe with an orange sole). Displaying incorrect product images can lead users to purchase the wrong item or doubt product details.",
+            "improvement_suggestion": "Replace the mismatched black shoe image with an image of the actual 'Signature Canvas Low-Top' product in a different angle or lifestyle shot.",
+            "severity": 3
+          }
+        ],
+        "error": null,
+        "raw_response": "[{\"violated_heuristic\":\"H4 — Consistency and Standards\",\"interface_element\":\"Customer Reviews rating stars\",\"rationale\":\"The overall rating text displays '4.8 out of 5', and individual review quotes express high satisfaction, yet all star icons (both summary and individual review cards) are entirely unfilled (showing 0 filled stars). This creates a direct contradiction between numerical/textual feedback and visual representations.\",\"improvement_suggestion\":\"Ensure star icons accurately reflect the quantitative rating values, filling 4.8 stars in the summary and 5 filled stars for individual 5-star reviews.\",\"severity\":3},{\"violated_heuristic\":\"H5 — Error Prevention\",\"interface_element\":\"Product image gallery\",\"rationale\":\"The gallery for the 'Signature Canvas Low-Top' (a white sneaker) includes an image of an entirely different product (a black athletic mid-top shoe with an orange sole). Displaying incorrect product images can lead users to purchase the wrong item or doubt product details.\",\"improvement_suggestion\":\"Replace the mismatched black shoe image with an image of the actual 'Signature Canvas Low-Top' product in a different angle or lifestyle shot.\",\"severity\":3}]"
+      }
+    },
+    "03": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Header cart icon badge vs. Order Summary item count",
+            "rationale": "The cart icon in the top-right header displays a badge count of '3', while the Order Summary panel states 'Subtotal (4 items)'. This inconsistency between unique item count and total quantity without explicit context creates confusion for the user.",
+            "improvement_suggestion": "Standardize item count representation across the interface, ensuring the header badge matches the total quantity of items or explicitly labeling distinct line items.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Order Summary subtotal calculation",
+            "rationale": "The subtotal of $1,810.00 does not match the sum of the listed items ($295.00 + $1,150.00 + $180.00 = $1,625.00, or $1,805.00 if $180.00 is treated as a unit price for 2 items). The interface displays incorrect mathematical totals without explanation.",
+            "improvement_suggestion": "Ensure all monetary calculations update accurately based on line item prices and quantities.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Commuter Tote item card pricing display",
+            "rationale": "When the quantity of Commuter Tote is set to 2, the display shows '$180.00' without clarifying whether this amount is the unit price or the multiplied total cost for both items.",
+            "improvement_suggestion": "Display the individual unit price alongside the calculated subtotal for line items with a quantity greater than 1 (e.g., '$90.00 each / $180.00 total').",
+            "severity": 2
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Header cart icon badge vs. Order Summary item count\",\n    \"rationale\": \"The cart icon in the top-right header displays a badge count of '3', while the Order Summary panel states 'Subtotal (4 items)'. This inconsistency between unique item count and total quantity without explicit context creates confusion for the user.\",\n    \"improvement_suggestion\": \"Standardize item count representation across the interface, ensuring the header badge matches the total quantity of items or explicitly labeling distinct line items.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H1 — Visibility of System Status\",\n    \"interface_element\": \"Order Summary subtotal calculation\",\n    \"rationale\": \"The subtotal of $1,810.00 does not match the sum of the listed items ($295.00 + $1,150.00 + $180.00 = $1,625.00, or $1,805.00 if $180.00 is treated as a unit price for 2 items). The interface displays incorrect mathematical totals without explanation.\",\n    \"improvement_suggestion\": \"Ensure all monetary calculations update accurately based on line item prices and quantities.\",\n    \"severity\": 3\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Commuter Tote item card pricing display\",\n    \"rationale\": \"When the quantity of Commuter Tote is set to 2, the display shows '$180.00' without clarifying whether this amount is the unit price or the multiplied total cost for both items.\",\n    \"improvement_suggestion\": \"Display the individual unit price alongside the calculated subtotal for line items with a quantity greater than 1 (e.g., '$90.00 each / $180.00 total').\",\n    \"severity\": 2\n  }\n]"
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Header cart icon badge vs. Order summary item count",
+            "rationale": "The shopping bag icon in the top header displays a badge with count '3', while the Order Summary panel states 'Subtotal (4 items)', creating conflicting information about cart quantity.",
+            "improvement_suggestion": "Ensure the cart badge in the header reflects the total quantity of items (4) to maintain consistency with the Order Summary.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Order Summary subtotal calculation",
+            "rationale": "The sum of individual item prices ($295.00 + $1,150.00 + $360.00 for two totes) equals $1,805.00, but the Order Summary displays a subtotal of $1,810.00.",
+            "improvement_suggestion": "Correct the arithmetic logic so that the displayed subtotal exactly matches the sum of the cart item prices.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Commuter Tote item price display",
+            "rationale": "The Commuter Tote card shows a quantity of 2 alongside the price '$180.00', leaving it ambiguous whether $180.00 represents the per-unit price or the total line item cost.",
+            "improvement_suggestion": "Explicitly clarify unit pricing (e.g., '$180.00 each') or display both unit price and line subtotal.",
+            "severity": 2
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Header cart icon badge vs. Order summary item count\",\n    \"rationale\": \"The shopping bag icon in the top header displays a badge with count '3', while the Order Summary panel states 'Subtotal (4 items)', creating conflicting information about cart quantity.\",\n    \"improvement_suggestion\": \"Ensure the cart badge in the header reflects the total quantity of items (4) to maintain consistency with the Order Summary.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Order Summary subtotal calculation\",\n    \"rationale\": \"The sum of individual item prices ($295.00 + $1,150.00 + $360.00 for two totes) equals $1,805.00, but the Order Summary displays a subtotal of $1,810.00.\",\n    \"improvement_suggestion\": \"Correct the arithmetic logic so that the displayed subtotal exactly matches the sum of the cart item prices.\",\n    \"severity\": 3\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Commuter Tote item price display\",\n    \"rationale\": \"The Commuter Tote card shows a quantity of 2 alongside the price '$180.00', leaving it ambiguous whether $180.00 represents the per-unit price or the total line item cost.\",\n    \"improvement_suggestion\": \"Explicitly clarify unit pricing (e.g., '$180.00 each') or display both unit price and line subtotal.\",\n    \"severity\": 2\n  }\n]"
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Shopping bag badge in header",
+            "rationale": "The shopping bag icon badge in the top-right navigation displays '3', whereas the Order Summary panel states 'Subtotal (4 items)'. Standard e-commerce conventions display total item quantity in the header badge, creating inconsistency between the badge number and the order summary count.",
+            "improvement_suggestion": "Update the header cart badge to display total item quantity ('4') to match the Order Summary line item count.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H5 — Error Prevention",
+            "interface_element": "Order Summary subtotal calculation",
+            "rationale": "The displayed line item prices ($295.00 + $1,150.00 + $180.00) do not mathematically sum to the stated Subtotal of $1,810.00 (whether calculated as unit price $180.00 x 2 = $360.00 totaling $1,805.00, or line total $180.00 totaling $1,625.00). Incorrect financial totals destroy user confidence during checkout.",
+            "improvement_suggestion": "Ensure the subtotal calculation dynamically and accurately reflects the sum of all item prices and quantities in the cart.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Commuter Tote item price display",
+            "rationale": "The 'Commuter Tote' line item has a quantity selector set to 2, but displays '$180.00' without indicating whether $180.00 represents the individual unit price or the multiplied line total.",
+            "improvement_suggestion": "Specify unit pricing for multi-quantity items (e.g., '$180.00 each' or displaying both unit price and line subtotal).",
+            "severity": 2
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Shopping bag badge in header\",\n    \"rationale\": \"The shopping bag icon badge in the top-right navigation displays '3', whereas the Order Summary panel states 'Subtotal (4 items)'. Standard e-commerce conventions display total item quantity in the header badge, creating inconsistency between the badge number and the order summary count.\",\n    \"improvement_suggestion\": \"Update the header cart badge to display total item quantity ('4') to match the Order Summary line item count.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H5 — Error Prevention\",\n    \"interface_element\": \"Order Summary subtotal calculation\",\n    \"rationale\": \"The displayed line item prices ($295.00 + $1,150.00 + $180.00) do not mathematically sum to the stated Subtotal of $1,810.00 (whether calculated as unit price $180.00 x 2 = $360.00 totaling $1,805.00, or line total $180.00 totaling $1,625.00). Incorrect financial totals destroy user confidence during checkout.\",\n    \"improvement_suggestion\": \"Ensure the subtotal calculation dynamically and accurately reflects the sum of all item prices and quantities in the cart.\",\n    \"severity\": 3\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Commuter Tote item price display\",\n    \"rationale\": \"The 'Commuter Tote' line item has a quantity selector set to 2, but displays '$180.00' without indicating whether $180.00 represents the individual unit price or the multiplied line total.\",\n    \"improvement_suggestion\": \"Specify unit pricing for multi-quantity items (e.g., '$180.00 each' or displaying both unit price and line subtotal).\",\n    \"severity\": 2\n  }\n]"
+      }
+    },
+    "04": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Category presentation cards",
+            "rationale": "The first four categories ('Rosto', 'Corpo', 'Cabelo', 'Banho') use organic curved image cutouts with text placed underneath, whereas the 'Óleos Essenciais' category uses a full-width rectangular banner with text overlaid directly on top of the image, creating visual inconsistency across equivalent content sections.",
+            "improvement_suggestion": "Standardize the layout and card styling across all category options in the grid.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Subheading paragraph text under 'Nossas Coleções'",
+            "rationale": "In the paragraph text, the letter 't' in the word 'nutrir' is misaligned vertically relative to the baseline, visually colliding with adjacent text and reducing visual quality.",
+            "improvement_suggestion": "Correct the font rendering and baseline alignment for the body text typography.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Footer icons under 'Follow Our Journey'",
+            "rationale": " reached via three custom abstract leaf icons without text labels or standard platform logos, making it ambiguous what channels or functions they represent.",
+            "improvement_suggestion": "Use standard recognizable social media brand icons or add clear text labels next to each icon.",
+            "severity": 2
+          }
+        ],
+        "error": null,
+        "raw_response": "[{\"violated_heuristic\":\"H4 — Consistency and Standards\",\"interface_element\":\"Category presentation cards\",\"rationale\":\"The first four categories ('Rosto', 'Corpo', 'Cabelo', 'Banho') use organic curved image cutouts with text placed underneath, whereas the 'Óleos Essenciais' category uses a full-width rectangular banner with text overlaid directly on top of the image, creating visual inconsistency across equivalent content sections.\",\"improvement_suggestion\":\"Standardize the layout and card styling across all category options in the grid.\",\"severity\":2},{\"violated_heuristic\":\"H8 — Aesthetic and Minimalist Design\",\"interface_element\":\"Subheading paragraph text under 'Nossas Coleções'\",\"rationale\":\"In the paragraph text, the letter 't' in the word 'nutrir' is misaligned vertically relative to the baseline, visually colliding with adjacent text and reducing visual quality.\",\"improvement_suggestion\":\"Correct the font rendering and baseline alignment for the body text typography.\",\"severity\":1},{\"violated_heuristic\":\"H6 — Recognition Rather Than Recall\",\"interface_element\":\"Footer icons under 'Follow Our Journey'\",\"rationale\":\" reached via three custom abstract leaf icons without text labels or standard platform logos, making it ambiguous what channels or functions they represent.\",\"improvement_suggestion\":\"Use standard recognizable social media brand icons or add clear text labels next to each icon.\",\"severity\":2}]"
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Sidebar filter controls",
+            "rationale": "The sidebar panel uses two visually distinct control types for filtering (checkboxes for skin type and pill-shaped tags for skin needs), creating inconsistent visual and interaction standards within the same filtering section.",
+            "improvement_suggestion": "Standardize the filter components by using a consistent control pattern, such as using checkboxes or selectable tags across all filter categories.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Footer icons under 'Follow Our Journey'",
+            "rationale": "The custom line icons displayed under 'Follow Our Journey' lack recognizable standard social media iconography and text labels, requiring users to guess their purpose.",
+            "improvement_suggestion": "Replace custom graphics with standard, recognizable social platform icons or add explicit text labels next to each icon.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Sidebar filter controls\",\n    \"rationale\": \"The sidebar panel uses two visually distinct control types for filtering (checkboxes for skin type and pill-shaped tags for skin needs), creating inconsistent visual and interaction standards within the same filtering section.\",\n    \"improvement_suggestion\": \"Standardize the filter components by using a consistent control pattern, such as using checkboxes or selectable tags across all filter categories.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Footer icons under 'Follow Our Journey'\",\n    \"rationale\": \"The custom line icons displayed under 'Follow Our Journey' lack recognizable standard social media iconography and text labels, requiring users to guess their purpose.\",\n    \"improvement_suggestion\": \"Replace custom graphics with standard, recognizable social platform icons or add explicit text labels next to each icon.\",\n    \"severity\": 1\n  }\n]"
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Top navigation bar active indicator ('Skin')",
+            "rationale": "The top navigation menu highlights 'Skin' with an active underline, whereas the main page content displays all product collections (including Body, Hair, Bath, and Essential Oils). This provides misleading feedback about the user's current location within the site hierarchy.",
+            "improvement_suggestion": "Update the active navigation state to accurately reflect the current page context, such as highlighting a 'Collections' item or removing the active underline when viewing the general collections overview.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Sidebar filter controls ('Tipo de Pele' and 'Necessidade')",
+            "rationale": "The sidebar filter uses square checkboxes for 'Tipo de Pele' (Skin Type) and pill/chip buttons for 'Necessidade' (Need) within the same filtering context. Mixing different UI controls for similar filtering tasks creates visual and behavioral inconsistency.",
+            "improvement_suggestion": "Standardize the filter control patterns across all filter categories in the sidebar by using consistent checkboxes or selection pills.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Footer 'Follow Our Journey' icons",
+            "rationale": "The icons displayed under 'Follow Our Journey' use abstract botanical and box graphics rather than standard, recognizable social media logos. Users are forced to guess which external platform or destination each icon represents.",
+            "improvement_suggestion": "Replace the custom abstract icons with standard, well-recognized social platform icons or include explicit text labels.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Collection cards ('Rosto', 'Corpo', 'Cabelo', 'Banho')",
+            "rationale": "The main collection cards rely only on static image shapes and plain titles without clear visual affordances (such as call-to-action buttons, link arrows, or visual framing) to signal that they are interactive elements leading to product categories.",
+            "improvement_suggestion": "Add explicit call-to-action buttons (e.g., 'Explore Collection') or directional arrows to clearly communicate that the cards are clickable.",
+            "severity": 2
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H1 — Visibility of System Status\",\n    \"interface_element\": \"Top navigation bar active indicator ('Skin')\",\n    \"rationale\": \"The top navigation menu highlights 'Skin' with an active underline, whereas the main page content displays all product collections (including Body, Hair, Bath, and Essential Oils). This provides misleading feedback about the user's current location within the site hierarchy.\",\n    \"improvement_suggestion\": \"Update the active navigation state to accurately reflect the current page context, such as highlighting a 'Collections' item or removing the active underline when viewing the general collections overview.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Sidebar filter controls ('Tipo de Pele' and 'Necessidade')\",\n    \"rationale\": \"The sidebar filter uses square checkboxes for 'Tipo de Pele' (Skin Type) and pill/chip buttons for 'Necessidade' (Need) within the same filtering context. Mixing different UI controls for similar filtering tasks creates visual and behavioral inconsistency.\",\n    \"improvement_suggestion\": \"Standardize the filter control patterns across all filter categories in the sidebar by using consistent checkboxes or selection pills.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Footer 'Follow Our Journey' icons\",\n    \"rationale\": \"The icons displayed under 'Follow Our Journey' use abstract botanical and box graphics rather than standard, recognizable social media logos. Users are forced to guess which external platform or destination each icon represents.\",\n    \"improvement_suggestion\": \"Replace the custom abstract icons with standard, well-recognized social platform icons or include explicit text labels.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Collection cards ('Rosto', 'Corpo', 'Cabelo', 'Banho')\",\n    \"rationale\": \"The main collection cards rely only on static image shapes and plain titles without clear visual affordances (such as call-to-action buttons, link arrows, or visual framing) to signal that they are interactive elements leading to product categories.\",\n    \"improvement_suggestion\": \"Add explicit call-to-action buttons (e.g., 'Explore Collection') or directional arrows to clearly communicate that the cards are clickable.\",\n    \"severity\": 2\n  }\n]"
+      }
+    },
+    "05": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Hero banner text description",
+            "rationale": "The paragraph text inside the semi-transparent frosted card in the hero section has low color contrast against its background, making the description difficult to read comfortably.",
+            "improvement_suggestion": "Increase the text contrast by selecting a darker font color or increasing the opacity of the overlay card to meet WCAG legibility guidelines.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "'Coleções em Destaque' card grid",
+            "rationale": "The middle category card ('Body') is vertically offset below the left ('Skin') and right ('Hair') cards, causing visual imbalance and inconsistent alignment across the grid.",
+            "improvement_suggestion": "Align the top edges of all three category cards along a uniform horizontal baseline for a clean and cohesive grid layout.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Header and footer navigation links",
+            "rationale": "The top header navigation labels categories as 'Skin', 'Body', and 'Hair', whereas the footer categorizes them as 'Skin Care', 'Body Care', and 'Hair Care'. Using different terms for identical categories creates inconsistency.",
+            "improvement_suggestion": "Adopt consistent terminology across both the header and footer menus (e.g., using 'Skin Care', 'Body Care', and 'Hair Care' consistently throughout).",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Hero banner text description\",\n    \"rationale\": \"The paragraph text inside the semi-transparent frosted card in the hero section has low color contrast against its background, making the description difficult to read comfortably.\",\n    \"improvement_suggestion\": \"Increase the text contrast by selecting a darker font color or increasing the opacity of the overlay card to meet WCAG legibility guidelines.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"'Coleções em Destaque' card grid\",\n    \"rationale\": \"The middle category card ('Body') is vertically offset below the left ('Skin') and right ('Hair') cards, causing visual imbalance and inconsistent alignment across the grid.\",\n    \"improvement_suggestion\": \"Align the top edges of all three category cards along a uniform horizontal baseline for a clean and cohesive grid layout.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Header and footer navigation links\",\n    \"rationale\": \"The top header navigation labels categories as 'Skin', 'Body', and 'Hair', whereas the footer categorizes them as 'Skin Care', 'Body Care', and 'Hair Care'. Using different terms for identical categories creates inconsistency.\",\n    \"improvement_suggestion\": \"Adopt consistent terminology across both the header and footer menus (e.g., using 'Skin Care', 'Body Care', and 'Hair Care' consistently throughout).\",\n    \"severity\": 1\n  }\n]"
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Category cards in the Featured Collections section",
+            "rationale": "The middle category card ('Body') is vertically offset from the adjacent 'Skin' and 'Hair' cards, creating an inconsistent alignment that violates standard grid layout patterns.",
+            "improvement_suggestion": "Align the top edges of all three featured collection cards along a uniform horizontal baseline.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Step indicator in the 'Momentos de Conexão' section",
+            "rationale": "The image card displays a step label '01' while three steps are listed on the right ('Purificação', 'Nutrição', 'Proteção'), but there are no visible navigation indicators or step controls showing how to view details for steps 02 and 03.",
+            "improvement_suggestion": "Add explicit step controls, such as tab indicators or pagination arrows, to clarify how to navigate between the different ritual steps.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Section subheadings and visual labels",
+            "rationale": "Small uppercase text labels like 'BOTANICAL SCIENCE' and 'O RITUAL FRESH' use low-contrast text colors against their background surfaces, reducing legibility and visual hierarchy clarity.",
+            "improvement_suggestion": "Increase the color contrast and font weight of small section labels to ensure optimal legibility across backgrounds.",
+            "severity": 2
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Category cards in the Featured Collections section\",\n    \"rationale\": \"The middle category card ('Body') is vertically offset from the adjacent 'Skin' and 'Hair' cards, creating an inconsistent alignment that violates standard grid layout patterns.\",\n    \"improvement_suggestion\": \"Align the top edges of all three featured collection cards along a uniform horizontal baseline.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Step indicator in the 'Momentos de Conexão' section\",\n    \"rationale\": \"The image card displays a step label '01' while three steps are listed on the right ('Purificação', 'Nutrição', 'Proteção'), but there are no visible navigation indicators or step controls showing how to view details for steps 02 and 03.\",\n    \"improvement_suggestion\": \"Add explicit step controls, such as tab indicators or pagination arrows, to clarify how to navigate between the different ritual steps.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Section subheadings and visual labels\",\n    \"rationale\": \"Small uppercase text labels like 'BOTANICAL SCIENCE' and 'O RITUAL FRESH' use low-contrast text colors against their background surfaces, reducing legibility and visual hierarchy clarity.\",\n    \"improvement_suggestion\": \"Increase the color contrast and font weight of small section labels to ensure optimal legibility across backgrounds.\",\n    \"severity\": 2\n  }\n]"
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Hero banner overlay card text",
+            "rationale": "The text 'BOTANICAL SCIENCE' and the introductory paragraph inside the translucent overlay box have very low contrast against the semi-transparent background and foliage image, reducing legibility.",
+            "improvement_suggestion": "Increase the opacity of the overlay box background or use a higher-contrast text color to ensure clear legibility.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "'Momentos de Conexão' section step badge",
+            "rationale": "The image on the left displays a card marked '01', but the three ritual steps on the right ('Purificação', 'Nutrição', 'Proteção') are not numbered or visually associated with step '01', requiring users to guess how the list items correlate with the numbered step card.",
+            "improvement_suggestion": "Add explicit step numbers (01, 02, 03) to the list items on the right or clear active state indicators to visually link each ritual step to the corresponding card detail.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "'Coleções em Destaque' section cards",
+            "rationale": "The middle card ('Body') is vertically shifted downward compared to the adjacent 'Skin' and 'Hair' cards, creating an inconsistent top visual alignment across the collection grid.",
+            "improvement_suggestion": "Align the top edges of all three product category cards evenly along the same visual line.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Hero banner overlay card text\",\n    \"rationale\": \"The text 'BOTANICAL SCIENCE' and the introductory paragraph inside the translucent overlay box have very low contrast against the semi-transparent background and foliage image, reducing legibility.\",\n    \"improvement_suggestion\": \"Increase the opacity of the overlay box background or use a higher-contrast text color to ensure clear legibility.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"'Momentos de Conexão' section step badge\",\n    \"rationale\": \"The image on the left displays a card marked '01', but the three ritual steps on the right ('Purificação', 'Nutrição', 'Proteção') are not numbered or visually associated with step '01', requiring users to guess how the list items correlate with the numbered step card.\",\n    \"improvement_suggestion\": \"Add explicit step numbers (01, 02, 03) to the list items on the right or clear active state indicators to visually link each ritual step to the corresponding card detail.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"'Coleções em Destaque' section cards\",\n    \"rationale\": \"The middle card ('Body') is vertically shifted downward compared to the adjacent 'Skin' and 'Hair' cards, creating an inconsistent top visual alignment across the collection grid.\",\n    \"improvement_suggestion\": \"Align the top edges of all three product category cards evenly along the same visual line.\",\n    \"severity\": 1\n  }\n]"
+      }
+    },
+    "06": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Cards in 'Processo Ético e Transparente' section",
+            "rationale": "The middle card ('Comércio Justo') features a dark green background while the surrounding cards use light beige backgrounds. This inconsistent visual treatment falsely suggests a selected state or primary emphasis without explicit context.",
+            "improvement_suggestion": "Apply consistent background colors and typography across equivalent cards within the same section.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Section category labels and footer links",
+            "rationale": "Metadata text such as '01 — RASTREABILIDADE', '02 — NOSSO MÉTODO', card descriptions, and footer links suffer from extremely low visual contrast against light backgrounds, compromising readability.",
+            "improvement_suggestion": "Increase the contrast ratio of small text elements to comply with accessibility standards and improve legibility.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Footer icon links",
+            "rationale": "The footer includes standalone icons (globe and leaf symbols) under the contact section without labels, forcing users to guess their meaning or destination.",
+            "improvement_suggestion": "Accompany icons with explicit text labels to clarify their function and destination.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Heading typography spacing",
+            "rationale": "Headings such as 'Processo Ético e Transparente' and 'O Ciclo de Vida do Produto' exhibit irregular letter spacing and word breaks ('Transparen te' and 'Produ to'), detracting from a clean visual presentation.",
+            "improvement_suggestion": "Adjust font rendering and kerning CSS properties to prevent unintended breaks inside words.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Cards in 'Processo Ético e Transparente' section\",\n    \"rationale\": \"The middle card ('Comércio Justo') features a dark green background while the surrounding cards use light beige backgrounds. This inconsistent visual treatment falsely suggests a selected state or primary emphasis without explicit context.\",\n    \"improvement_suggestion\": \"Apply consistent background colors and typography across equivalent cards within the same section.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Section category labels and footer links\",\n    \"rationale\": \"Metadata text such as '01 — RASTREABILIDADE', '02 — NOSSO MÉTODO', card descriptions, and footer links suffer from extremely low visual contrast against light backgrounds, compromising readability.\",\n    \"improvement_suggestion\": \"Increase the contrast ratio of small text elements to comply with accessibility standards and improve legibility.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Footer icon links\",\n    \"rationale\": \"The footer includes standalone icons (globe and leaf symbols) under the contact section without labels, forcing users to guess their meaning or destination.\",\n    \"improvement_suggestion\": \"Accompany icons with explicit text labels to clarify their function and destination.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Heading typography spacing\",\n    \"rationale\": \"Headings such as 'Processo Ético e Transparente' and 'O Ciclo de Vida do Produto' exhibit irregular letter spacing and word breaks ('Transparen te' and 'Produ to'), detracting from a clean visual presentation.\",\n    \"improvement_suggestion\": \"Adjust font rendering and kerning CSS properties to prevent unintended breaks inside words.\",\n    \"severity\": 1\n  }\n]"
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Body text and card descriptions",
+            "rationale": "The body text throughout multiple sections (including section descriptions, card subtitles, and footer links) uses an extremely low-contrast font color against beige backgrounds, making content difficult to read.",
+            "improvement_suggestion": "Increase the contrast ratio of body text using darker gray or black text colors to satisfy legibility standards.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Section headings",
+            "rationale": "Headings such as 'Processo Ético e Transpare nte' and 'O Ciclo de Vida do Produ to' split single words with spaces and inconsistent font weights mid-word, breaking standard typographic standards.",
+            "improvement_suggestion": "Keep single words intact without inserting spaces or mid-word formatting shifts.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Processo Ético e Transparente card layout",
+            "rationale": "The central card 'Comércio Justo' uses an inverted dark green background style while the surrounding cards use light beige backgrounds, creating unnecessary visual inconsistency among items of equivalent hierarchy.",
+            "improvement_suggestion": "Apply uniform background colors across all three cards to maintain visual balance and standard card presentation.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Body text and card descriptions\",\n    \"rationale\": \"The body text throughout multiple sections (including section descriptions, card subtitles, and footer links) uses an extremely low-contrast font color against beige backgrounds, making content difficult to read.\",\n    \"improvement_suggestion\": \"Increase the contrast ratio of body text using darker gray or black text colors to satisfy legibility standards.\",\n    \"severity\": 3\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Section headings\",\n    \"rationale\": \"Headings such as 'Processo Ético e Transpare nte' and 'O Ciclo de Vida do Produ to' split single words with spaces and inconsistent font weights mid-word, breaking standard typographic standards.\",\n    \"improvement_suggestion\": \"Keep single words intact without inserting spaces or mid-word formatting shifts.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Processo Ético e Transparente card layout\",\n    \"rationale\": \"The central card 'Comércio Justo' uses an inverted dark green background style while the surrounding cards use light beige backgrounds, creating unnecessary visual inconsistency among items of equivalent hierarchy.\",\n    \"improvement_suggestion\": \"Apply uniform background colors across all three cards to maintain visual balance and standard card presentation.\",\n    \"severity\": 1\n  }\n]"
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Text content and metadata across the page, including section tags ('01 — RASTREABILIDADE'), card body text, and footer links",
+            "rationale": "Several text elements feature extremely low color contrast against the light beige background and very small font sizes, significantly reducing legibility.",
+            "improvement_suggestion": "Increase font size and color contrast for body text, subtitles, and footer links to comply with accessibility standards and improve readability.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Cards in the 'Processo Ético e Transparente' section",
+            "rationale": "The card 'Comércio Justo' is styled with a dark green background and inverted text color, whereas the adjacent cards 'Ciência Limpa' and 'Cruelty Free' are styled with light backgrounds, breaking visual consistency for elements of the same hierarchy.",
+            "improvement_suggestion": "Standardize the background color and typography style across all three cards in the section.",
+            "severity": 2
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Text content and metadata across the page, including section tags ('01 — RASTREABILIDADE'), card body text, and footer links\",\n    \"rationale\": \"Several text elements feature extremely low color contrast against the light beige background and very small font sizes, significantly reducing legibility.\",\n    \"improvement_suggestion\": \"Increase font size and color contrast for body text, subtitles, and footer links to comply with accessibility standards and improve readability.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Cards in the 'Processo Ético e Transparente' section\",\n    \"rationale\": \"The card 'Comércio Justo' is styled with a dark green background and inverted text color, whereas the adjacent cards 'Ciência Limpa' and 'Cruelty Free' are styled with light backgrounds, breaking visual consistency for elements of the same hierarchy.\",\n    \"improvement_suggestion\": \"Standardize the background color and typography style across all three cards in the section.\",\n    \"severity\": 2\n  }\n]"
+      }
+    },
+    "07": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Product category/collection labels",
+            "rationale": "The sub-text labels located below the product titles (such as 'ATELIER L'ÉLÉGANCE', 'HERITAGE SERIES', 'BIJOUX ATELIER') use an extremely dark gray font on a dark background, making them nearly illegible due to insufficient contrast.",
+            "improvement_suggestion": "Increase the text contrast by using a lighter text color to ensure readability and compliance with visual accessibility standards.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Product rating stars",
+            "rationale": "All product cards display five completely unfilled rating stars with no review counts or score metrics. Displaying empty rating placeholders across all products adds redundant visual clutter without offering helpful information.",
+            "improvement_suggestion": "Only display rating stars when a product has received reviews, or include a review count alongside populated ratings.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Hero section call-to-action button",
+            "rationale": "The hero section headline and description promote 'The Heritage Collection', but the main call-to-action button is labeled 'Discover The Atelier', causing confusion about the target destination of the action.",
+            "improvement_suggestion": "Change the button text to match the featured content, such as 'Explore The Heritage Collection'.",
+            "severity": 2
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Product category/collection labels\",\n    \"rationale\": \"The sub-text labels located below the product titles (such as 'ATELIER L'ÉLÉGANCE', 'HERITAGE SERIES', 'BIJOUX ATELIER') use an extremely dark gray font on a dark background, making them nearly illegible due to insufficient contrast.\",\n    \"improvement_suggestion\": \"Increase the text contrast by using a lighter text color to ensure readability and compliance with visual accessibility standards.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Product rating stars\",\n    \"rationale\": \"All product cards display five completely unfilled rating stars with no review counts or score metrics. Displaying empty rating placeholders across all products adds redundant visual clutter without offering helpful information.\",\n    \"improvement_suggestion\": \"Only display rating stars when a product has received reviews, or include a review count alongside populated ratings.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Hero section call-to-action button\",\n    \"rationale\": \"The hero section headline and description promote 'The Heritage Collection', but the main call-to-action button is labeled 'Discover The Atelier', causing confusion about the target destination of the action.\",\n    \"improvement_suggestion\": \"Change the button text to match the featured content, such as 'Explore The Heritage Collection'.\",\n    \"severity\": 2\n  }\n]"
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Secondary text beneath product titles",
+            "rationale": "The text indicating sub-categories or collections (e.g., 'ATELIER L'ÉLÉGANCE', 'HERITAGE SERIES') is rendered in a faint dark-grey tone against a black background, causing low visual contrast and poor legibility.",
+            "improvement_suggestion": "Increase the text contrast ratio to meet WCAG legibility guidelines for small secondary text.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Product rating star indicators",
+            "rationale": "Every product displays five empty star icons without any accompanying numerical score or review count, creating ambiguity about whether products have received 0-star ratings or simply zero customer reviews.",
+            "improvement_suggestion": "Add a review count next to the star rating, or hide rating stars completely for items that have not yet received reviews.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H2 — Match Between the System and the Real World",
+            "interface_element": "Hero section text vs. Product grid items",
+            "rationale": "The hero section explicitly describes 'The Heritage Collection' as 'meticulously crafted timepieces', yet the grid displayed immediately below contains a mixture of perfume, necklaces, and handbags alongside watches.",
+            "improvement_suggestion": "Align the hero text to accurately describe the entire product range shown, or filter the default product grid to display only timepieces when featuring that specific collection text.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Secondary text beneath product titles\",\n    \"rationale\": \"The text indicating sub-categories or collections (e.g., 'ATELIER L'ÉLÉGANCE', 'HERITAGE SERIES') is rendered in a faint dark-grey tone against a black background, causing low visual contrast and poor legibility.\",\n    \"improvement_suggestion\": \"Increase the text contrast ratio to meet WCAG legibility guidelines for small secondary text.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H1 — Visibility of System Status\",\n    \"interface_element\": \"Product rating star indicators\",\n    \"rationale\": \"Every product displays five empty star icons without any accompanying numerical score or review count, creating ambiguity about whether products have received 0-star ratings or simply zero customer reviews.\",\n    \"improvement_suggestion\": \"Add a review count next to the star rating, or hide rating stars completely for items that have not yet received reviews.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H2 — Match Between the System and the Real World\",\n    \"interface_element\": \"Hero section text vs. Product grid items\",\n    \"rationale\": \"The hero section explicitly describes 'The Heritage Collection' as 'meticulously crafted timepieces', yet the grid displayed immediately below contains a mixture of perfume, necklaces, and handbags alongside watches.\",\n    \"improvement_suggestion\": \"Align the hero text to accurately describe the entire product range shown, or filter the default product grid to display only timepieces when featuring that specific collection text.\",\n    \"severity\": 1\n  }\n]"
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Hero section call-to-action button",
+            "rationale": "The hero section prominent title and copy focus on 'The Heritage Collection' timepieces, but the primary button reads 'Discover The Atelier'. This creates an expectation mismatch between the displayed content and the primary action label.",
+            "improvement_suggestion": "Change the button text to match the featured content, such as 'Shop The Collection' or 'Explore Heritage Timepieces'.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Product rating stars",
+            "rationale": "Every product card displays five empty star icons despite having no numerical rating or review count. Displaying redundant empty icons adds unnecessary visual noise across the grid.",
+            "improvement_suggestion": "Hide star ratings for products that have not yet received reviews, or display the review count alongside stars only when reviews exist.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Category text below product titles",
+            "rationale": "The secondary text beneath product titles (e.g., 'ATELIER L'ÉLÉGANCE', 'HERITAGE SERIES') uses an extremely low contrast dark grey against a black background, reducing readability.",
+            "improvement_suggestion": "Increase the visual contrast of the category labels to ensure comfortable legibility.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Header utility icons",
+            "rationale": "The top-right utility actions (wishlist heart, shopping bag, and user account) rely solely on line icons without textual labels.",
+            "improvement_suggestion": "Include clear text labels next to or below the icons to reinforce their functions without reliance on visual recognition alone.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Hero section call-to-action button\",\n    \"rationale\": \"The hero section prominent title and copy focus on 'The Heritage Collection' timepieces, but the primary button reads 'Discover The Atelier'. This creates an expectation mismatch between the displayed content and the primary action label.\",\n    \"improvement_suggestion\": \"Change the button text to match the featured content, such as 'Shop The Collection' or 'Explore Heritage Timepieces'.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Product rating stars\",\n    \"rationale\": \"Every product card displays five empty star icons despite having no numerical rating or review count. Displaying redundant empty icons adds unnecessary visual noise across the grid.\",\n    \"improvement_suggestion\": \"Hide star ratings for products that have not yet received reviews, or display the review count alongside stars only when reviews exist.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Category text below product titles\",\n    \"rationale\": \"The secondary text beneath product titles (e.g., 'ATELIER L'ÉLÉGANCE', 'HERITAGE SERIES') uses an extremely low contrast dark grey against a black background, reducing readability.\",\n    \"improvement_suggestion\": \"Increase the visual contrast of the category labels to ensure comfortable legibility.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Header utility icons\",\n    \"rationale\": \"The top-right utility actions (wishlist heart, shopping bag, and user account) rely solely on line icons without textual labels.\",\n    \"improvement_suggestion\": \"Include clear text labels next to or below the icons to reinforce their functions without reliance on visual recognition alone.\",\n    \"severity\": 1\n  }\n]"
+      }
+    },
+    "08": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "First product thumbnail image",
+            "rationale": "The primary selected thumbnail under the main gown image displays a screenshot of a mobile audio/smart device app interface rather than a photo of the evening gown. This creates a severe content inconsistency on a luxury product page.",
+            "improvement_suggestion": "Replace the incorrect app screenshot thumbnail with a valid product photograph showing a different angle or detail of the dress.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Star rating indicator",
+            "rationale": "The rating component shows five empty (unfilled) star icons alongside text indicating '(48 Reviews)'. This presents conflicting system status, making it unclear what the actual average rating of the product is.",
+            "improvement_suggestion": "Fill the star icons according to the calculated average review score to accurately communicate customer satisfaction.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Color swatches",
+            "rationale": "The color selection swatches feature very dark circles set against a near-black background, making it difficult for users to visually distinguish between color options.",
+            "improvement_suggestion": "Add a visible contrasting outer ring or lighter border around each color swatch to make dark color options clearly discernible.",
+            "severity": 2
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"First product thumbnail image\",\n    \"rationale\": \"The primary selected thumbnail under the main gown image displays a screenshot of a mobile audio/smart device app interface rather than a photo of the evening gown. This creates a severe content inconsistency on a luxury product page.\",\n    \"improvement_suggestion\": \"Replace the incorrect app screenshot thumbnail with a valid product photograph showing a different angle or detail of the dress.\",\n    \"severity\": 3\n  },\n  {\n    \"violated_heuristic\": \"H1 — Visibility of System Status\",\n    \"interface_element\": \"Star rating indicator\",\n    \"rationale\": \"The rating component shows five empty (unfilled) star icons alongside text indicating '(48 Reviews)'. This presents conflicting system status, making it unclear what the actual average rating of the product is.\",\n    \"improvement_suggestion\": \"Fill the star icons according to the calculated average review score to accurately communicate customer satisfaction.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Color swatches\",\n    \"rationale\": \"The color selection swatches feature very dark circles set against a near-black background, making it difficult for users to visually distinguish between color options.\",\n    \"improvement_suggestion\": \"Add a visible contrasting outer ring or lighter border around each color swatch to make dark color options clearly discernible.\",\n    \"severity\": 2\n  }\n]"
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Product thumbnail gallery",
+            "rationale": "The first thumbnail beneath the primary product image shows a mobile application interface dial rather than a photograph of the gown, causing a visual and context mismatch.",
+            "improvement_suggestion": "Replace the application screenshot thumbnail with a photo of the product.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Star rating display",
+            "rationale": "The rating section shows '48 Reviews' but displays all five stars as empty outlines, failing to visually communicate the actual average rating score.",
+            "improvement_suggestion": "Fill the star icons according to the average review score to accurately communicate feedback status.",
+            "severity": 2
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Product thumbnail gallery\",\n    \"rationale\": \"The first thumbnail beneath the primary product image shows a mobile application interface dial rather than a photograph of the gown, causing a visual and context mismatch.\",\n    \"improvement_suggestion\": \"Replace the application screenshot thumbnail with a photo of the product.\",\n    \"severity\": 3\n  },\n  {\n    \"violated_heuristic\": \"H1 — Visibility of System Status\",\n    \"interface_element\": \"Star rating display\",\n    \"rationale\": \"The rating section shows '48 Reviews' but displays all five stars as empty outlines, failing to visually communicate the actual average rating score.\",\n    \"improvement_suggestion\": \"Fill the star icons according to the average review score to accurately communicate feedback status.\",\n    \"severity\": 2\n  }\n]"
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "First product image gallery thumbnail",
+            "rationale": "The first thumbnail below the main product view displays an unrelated mobile application user interface containing control dials instead of a photo of the clothing item. This irrelevant image clutter confuses users inspecting product details.",
+            "improvement_suggestion": "Replace the incorrect mobile application screenshot with an authentic photo of the evening gown showing a specific detail or alternate angle.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Product cards in the 'You May Also Like' section",
+            "rationale": "The imagery styles across recommended product cards are inconsistent: one item is presented on a clothes hanger against a lit wall, another in front of a windowed interior, and others on mannequins with plain backgrounds. This disrupts visual harmony and catalog consistency.",
+            "improvement_suggestion": "Standardize product photography guidelines across all recommendations, using consistent lighting, framing, and presentation context.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Header search input field",
+            "rationale": "The search input field placeholder text 'Search Atelier...' has extremely low visual contrast against the dark search container and background, making it hard to see and read.",
+            "improvement_suggestion": "Increase the color contrast of the placeholder text and border of the search field to ensure high readability and WCAG compliance.",
+            "severity": 2
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"First product image gallery thumbnail\",\n    \"rationale\": \"The first thumbnail below the main product view displays an unrelated mobile application user interface containing control dials instead of a photo of the clothing item. This irrelevant image clutter confuses users inspecting product details.\",\n    \"improvement_suggestion\": \"Replace the incorrect mobile application screenshot with an authentic photo of the evening gown showing a specific detail or alternate angle.\",\n    \"severity\": 3\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Product cards in the 'You May Also Like' section\",\n    \"rationale\": \"The imagery styles across recommended product cards are inconsistent: one item is presented on a clothes hanger against a lit wall, another in front of a windowed interior, and others on mannequins with plain backgrounds. This disrupts visual harmony and catalog consistency.\",\n    \"improvement_suggestion\": \"Standardize product photography guidelines across all recommendations, using consistent lighting, framing, and presentation context.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Header search input field\",\n    \"rationale\": \"The search input field placeholder text 'Search Atelier...' has extremely low visual contrast against the dark search container and background, making it hard to see and read.\",\n    \"improvement_suggestion\": \"Increase the color contrast of the placeholder text and border of the search field to ensure high readability and WCAG compliance.\",\n    \"severity\": 2\n  }\n]"
+      }
+    },
+    "09": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Shipping progress bar",
+            "rationale": "The shipping progress bar indicates that the user needs to add $250.00 for free shipping, but it does not display the overall spending threshold needed or explicit numerical progress breakdown, leaving users uninformed of the exact goal amount.",
+            "improvement_suggestion": "Include explicit numerical markers for current progress and total target threshold (e.g., '$2,750 / $3,000 spent for free shipping') above or next to the progress bar.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Dot icons below the Checkout button",
+            "rationale": "There are four small, unlabeled, low-contrast dot indicators directly beneath the Checkout button whose purpose and functionality are completely ambiguous to the user.",
+            "improvement_suggestion": "Replace the dots with recognizable payment icon logos (such as Visa, Mastercard, PayPal) or remove them if they serve no interactive purpose.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Trust badge icons and text labels below the shopping cart list",
+            "rationale": "The trust badges ('Authentic Designer Wear', 'Encrypted Secure Payment', 'Tracked Express Shipping') feature very low visual contrast text and icons against the dark background, reducing legibility.",
+            "improvement_suggestion": "Increase the text and icon color brightness to meet WCAG visual contrast standards for dark mode interfaces.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[{\"violated_heuristic\":\"H1 — Visibility of System Status\",\"interface_element\":\"Shipping progress bar\",\"rationale\":\"The shipping progress bar indicates that the user needs to add $250.00 for free shipping, but it does not display the overall spending threshold needed or explicit numerical progress breakdown, leaving users uninformed of the exact goal amount.\",\"improvement_suggestion\":\"Include explicit numerical markers for current progress and total target threshold (e.g., '$2,750 / $3,000 spent for free shipping') above or next to the progress bar.\",\"severity\":2},{\"violated_heuristic\":\"H6 — Recognition Rather Than Recall\",\"interface_element\":\"Dot icons below the Checkout button\",\"rationale\":\"There are four small, unlabeled, low-contrast dot indicators directly beneath the Checkout button whose purpose and functionality are completely ambiguous to the user.\",\"improvement_suggestion\":\"Replace the dots with recognizable payment icon logos (such as Visa, Mastercard, PayPal) or remove them if they serve no interactive purpose.\",\"severity\":2},{\"violated_heuristic\":\"H8 — Aesthetic and Minimalist Design\",\"interface_element\":\"Trust badge icons and text labels below the shopping cart list\",\"rationale\":\"The trust badges ('Authentic Designer Wear', 'Encrypted Secure Payment', 'Tracked Express Shipping') feature very low visual contrast text and icons against the dark background, reducing legibility.\",\"improvement_suggestion\":\"Increase the text and icon color brightness to meet WCAG visual contrast standards for dark mode interfaces.\",\"severity\":1}]"
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Header shopping bag icon",
+            "rationale": "The shopping bag icon in the header does not display an item count badge (despite 2 items being in the cart) nor an active visual state to indicate the user is on the cart page.",
+            "improvement_suggestion": "Add a badge with the item count to the cart icon and visually highlight it to indicate the current active page.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H3 — User Control and Freedom",
+            "interface_element": "Cart page navigation controls",
+            "rationale": "There is no explicit 'Continue Shopping' action provided on the cart page, requiring users to rely on header navigation or browser back controls to resume browsing.",
+            "improvement_suggestion": "Include a visible 'Continue Shopping' link or button on the cart page.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Quantity adjustment icons and trash bin controls",
+            "rationale": "The minus, plus, and trash icons next to the cart items have extremely low contrast against the dark background, making them hard to see and interact with.",
+            "improvement_suggestion": "Increase the visual contrast of control icons to ensure high legibility and compliance with accessibility standards.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Indicator dots below Checkout button",
+            "rationale": "Four small, dark dots are placed beneath the main Checkout button without any context, function, or adequate visual contrast, adding unnecessary visual clutter.",
+            "improvement_suggestion": "Remove the unexplained dots below the Checkout button to simplify the summary card layout.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H1 — Visibility of System Status\",\n    \"interface_element\": \"Header shopping bag icon\",\n    \"rationale\": \"The shopping bag icon in the header does not display an item count badge (despite 2 items being in the cart) nor an active visual state to indicate the user is on the cart page.\",\n    \"improvement_suggestion\": \"Add a badge with the item count to the cart icon and visually highlight it to indicate the current active page.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H3 — User Control and Freedom\",\n    \"interface_element\": \"Cart page navigation controls\",\n    \"rationale\": \"There is no explicit 'Continue Shopping' action provided on the cart page, requiring users to rely on header navigation or browser back controls to resume browsing.\",\n    \"improvement_suggestion\": \"Include a visible 'Continue Shopping' link or button on the cart page.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Quantity adjustment icons and trash bin controls\",\n    \"rationale\": \"The minus, plus, and trash icons next to the cart items have extremely low contrast against the dark background, making them hard to see and interact with.\",\n    \"improvement_suggestion\": \"Increase the visual contrast of control icons to ensure high legibility and compliance with accessibility standards.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Indicator dots below Checkout button\",\n    \"rationale\": \"Four small, dark dots are placed beneath the main Checkout button without any context, function, or adequate visual contrast, adding unnecessary visual clutter.\",\n    \"improvement_suggestion\": \"Remove the unexplained dots below the Checkout button to simplify the summary card layout.\",\n    \"severity\": 1\n  }\n]"
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Icon indicators below the CHECKOUT button",
+            "rationale": "There are four small dark square icons located underneath the CHECKOUT button in the Order Summary container that have extremely low contrast against the dark background, making them nearly invisible and unreadable.",
+            "improvement_suggestion": "Increase the visual contrast of these indicators or remove them if they are non-functional decorative elements.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Icon indicators below the CHECKOUT button\",\n    \"rationale\": \"There are four small dark square icons located underneath the CHECKOUT button in the Order Summary container that have extremely low contrast against the dark background, making them nearly invisible and unreadable.\",\n    \"improvement_suggestion\": \"Increase the visual contrast of these indicators or remove them if they are non-functional decorative elements.\",\n    \"severity\": 1\n  }\n]"
+      }
+    },
+    "10": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Product thumbnail gallery",
+            "rationale": "The product thumbnail gallery on the left includes images of completely unrelated products (over-ear headphones and a potted plant) alongside the watch. This violates visual and functional consistency, confusing users about the product being purchased.",
+            "improvement_suggestion": "Ensure the image gallery only contains secondary photographs and angles relevant to the CHRONO-01 ARCHIVE watch.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Footer copyright notice",
+            "rationale": "The site branding prominently displays 'MODERN' in both header and footer logos, yet the footer copyright text references 'ARKT MARKETPLACE'. This brand name inconsistency can cause confusion regarding the site's identity.",
+            "improvement_suggestion": "Standardize the brand name across the platform by updating the copyright text to reference 'MODERN'.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Product thumbnail gallery\",\n    \"rationale\": \"The product thumbnail gallery on the left includes images of completely unrelated products (over-ear headphones and a potted plant) alongside the watch. This violates visual and functional consistency, confusing users about the product being purchased.\",\n    \"improvement_suggestion\": \"Ensure the image gallery only contains secondary photographs and angles relevant to the CHRONO-01 ARCHIVE watch.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Footer copyright notice\",\n    \"rationale\": \"The site branding prominently displays 'MODERN' in both header and footer logos, yet the footer copyright text references 'ARKT MARKETPLACE'. This brand name inconsistency can cause confusion regarding the site's identity.\",\n    \"improvement_suggestion\": \"Standardize the brand name across the platform by updating the copyright text to reference 'MODERN'.\",\n    \"severity\": 1\n  }\n]"
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Product image gallery thumbnails",
+            "rationale": "The thumbnail list on the left includes images of completely unrelated products, such as headphones and a potted plant, for a wristwatch product page.",
+            "improvement_suggestion": "Ensure all gallery thumbnails exclusively display photos and details of the selected watch product.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Footer copyright notice",
+            "rationale": "The top navigation header identifies the site as MODERN, whereas the footer copyright line attributes ownership to ARKT MARKETPLACE, creating confusing brand inconsistency.",
+            "improvement_suggestion": "Align footer branding with the primary site logo so the identity remains consistent throughout the page.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[{\"violated_heuristic\":\"H4 — Consistency and Standards\",\"interface_element\":\"Product image gallery thumbnails\",\"rationale\":\"The thumbnail list on the left includes images of completely unrelated products, such as headphones and a potted plant, for a wristwatch product page.\",\"improvement_suggestion\":\"Ensure all gallery thumbnails exclusively display photos and details of the selected watch product.\",\"severity\":3},{\"violated_heuristic\":\"H4 — Consistency and Standards\",\"interface_element\":\"Footer copyright notice\",\"rationale\":\"The top navigation header identifies the site as MODERN, whereas the footer copyright line attributes ownership to ARKT MARKETPLACE, creating confusing brand inconsistency.\",\"improvement_suggestion\":\"Align footer branding with the primary site logo so the identity remains consistent throughout the page.\",\"severity\":1}]"
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Product image thumbnail gallery",
+            "rationale": "The thumbnail gallery displays images of completely unrelated products (a pair of headphones and a potted plant) alongside the watch. Standard e-commerce conventions dictate that product gallery thumbnails show alternative views, details, or color variants of the selected product.",
+            "improvement_suggestion": "Replace the unrelated images with alternate photos, angles, or detail shots of the CHRONO-01 ARCHIVE watch.",
+            "severity": 3
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Page layout and product title placement",
+            "rationale": "The product title ('CHRONO-01 ARCHIVE') and description are located far below the primary image area, disconnected from the pricing and purchase box positioned at the top right. Following standard web conventions, product titles should appear near the top of the buy box or directly above the primary content.",
+            "improvement_suggestion": "Position the product title and summary description at the top of the right-hand purchasing column above the price and action buttons.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Footer copyright text",
+            "rationale": "The site branding in the header and footer is displayed as 'MODERN', whereas the footer copyright text attributes ownership to 'ARKT MARKETPLACE'. This inconsistency in store branding may cause confusion regarding the merchant's identity.",
+            "improvement_suggestion": "Align the copyright text with the primary brand name by replacing 'ARKT MARKETPLACE' with 'MODERN'.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Product image thumbnail gallery\",\n    \"rationale\": \"The thumbnail gallery displays images of completely unrelated products (a pair of headphones and a potted plant) alongside the watch. Standard e-commerce conventions dictate that product gallery thumbnails show alternative views, details, or color variants of the selected product.\",\n    \"improvement_suggestion\": \"Replace the unrelated images with alternate photos, angles, or detail shots of the CHRONO-01 ARCHIVE watch.\",\n    \"severity\": 3\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Page layout and product title placement\",\n    \"rationale\": \"The product title ('CHRONO-01 ARCHIVE') and description are located far below the primary image area, disconnected from the pricing and purchase box positioned at the top right. Following standard web conventions, product titles should appear near the top of the buy box or directly above the primary content.\",\n    \"improvement_suggestion\": \"Position the product title and summary description at the top of the right-hand purchasing column above the price and action buttons.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Footer copyright text\",\n    \"rationale\": \"The site branding in the header and footer is displayed as 'MODERN', whereas the footer copyright text attributes ownership to 'ARKT MARKETPLACE'. This inconsistency in store branding may cause confusion regarding the merchant's identity.\",\n    \"improvement_suggestion\": \"Align the copyright text with the primary brand name by replacing 'ARKT MARKETPLACE' with 'MODERN'.\",\n    \"severity\": 1\n  }\n]"
+      }
+    },
+    "11": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H3 — User Control and Freedom",
+            "interface_element": "Saved For Later section items",
+            "rationale": "Items listed under 'Saved For Later' only present a 'MOVE TO BAG' option without any visible action or button to remove an item directly from the saved list.",
+            "improvement_suggestion": "Add a visible 'Remove' button or trash icon to each item card in the 'Saved For Later' section so users can remove items without having to move them back to the shopping bag.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Footer navigation links and copyright text",
+            "rationale": "The footer text links (such as 'SUSTAINABILITY', 'TRACK ORDER', 'STORE LOCATOR') and copyright text feature extremely low visual contrast against the background, reducing legibility.",
+            "improvement_suggestion": "Increase the contrast of the footer text by using a darker grey or black color to comply with WCAG accessibility standards.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Free Shipping Progress message text",
+            "rationale": "The secondary text 'Spend $20 more for free express shipping.' under the progress bar is rendered in an excessively small font size, making it difficult to read comfortably.",
+            "improvement_suggestion": "Increase the font size of the promotional microcopy to improve legibility and clarity.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H3 — User Control and Freedom\",\n    \"interface_element\": \"Saved For Later section items\",\n    \"rationale\": \"Items listed under 'Saved For Later' only present a 'MOVE TO BAG' option without any visible action or button to remove an item directly from the saved list.\",\n    \"improvement_suggestion\": \"Add a visible 'Remove' button or trash icon to each item card in the 'Saved For Later' section so users can remove items without having to move them back to the shopping bag.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Footer navigation links and copyright text\",\n    \"rationale\": \"The footer text links (such as 'SUSTAINABILITY', 'TRACK ORDER', 'STORE LOCATOR') and copyright text feature extremely low visual contrast against the background, reducing legibility.\",\n    \"improvement_suggestion\": \"Increase the contrast of the footer text by using a darker grey or black color to comply with WCAG accessibility standards.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Free Shipping Progress message text\",\n    \"rationale\": \"The secondary text 'Spend $20 more for free express shipping.' under the progress bar is rendered in an excessively small font size, making it difficult to read comfortably.\",\n    \"improvement_suggestion\": \"Increase the font size of the promotional microcopy to improve legibility and clarity.\",\n    \"severity\": 1\n  }\n]"
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H3 — User Control and Freedom",
+            "interface_element": "Shopping Bag item action buttons",
+            "rationale": "Items in the shopping bag only offer a 'REMOVE' button with no option to move them to 'Saved For Later', despite a 'Saved For Later' section being present on the page.",
+            "improvement_suggestion": "Provide a 'Save for Later' button alongside 'REMOVE' for items in the shopping bag.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Free Shipping Progress widget",
+            "rationale": "The widget indicates to 'Spend $20 more for free express shipping' without displaying the total required threshold amount, forcing users to calculate the target value in their head.",
+            "improvement_suggestion": "State the target amount required for free express shipping clearly within the progress banner.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H2 — Match Between the System and the Real World",
+            "interface_element": "30-Day Minimalist Returns label",
+            "rationale": "The phrasing '30-Day Minimalist Returns' uses ambiguous brand-specific language instead of standard e-commerce terminology familiar to users.",
+            "improvement_suggestion": "Change the label to standard terminology like '30-Day Free Returns' or 'Easy 30-Day Returns'.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Footer links and secondary summary text",
+            "rationale": "The footer links and order summary subtext use very low-contrast light grey text on a light background, reducing legibility and visual hierarchy.",
+            "improvement_suggestion": "Increase the text contrast ratio for all secondary labels and footer navigation items to improve legibility.",
+            "severity": 2
+          }
+        ],
+        "error": null,
+        "raw_response": "[{\"violated_heuristic\":\"H3 — User Control and Freedom\",\"interface_element\":\"Shopping Bag item action buttons\",\"rationale\":\"Items in the shopping bag only offer a 'REMOVE' button with no option to move them to 'Saved For Later', despite a 'Saved For Later' section being present on the page.\",\"improvement_suggestion\":\"Provide a 'Save for Later' button alongside 'REMOVE' for items in the shopping bag.\",\"severity\":2},{\"violated_heuristic\":\"H6 — Recognition Rather Than Recall\",\"interface_element\":\"Free Shipping Progress widget\",\"rationale\":\"The widget indicates to 'Spend $20 more for free express shipping' without displaying the total required threshold amount, forcing users to calculate the target value in their head.\",\"improvement_suggestion\":\"State the target amount required for free express shipping clearly within the progress banner.\",\"severity\":2},{\"violated_heuristic\":\"H2 — Match Between the System and the Real World\",\"interface_element\":\"30-Day Minimalist Returns label\",\"rationale\":\"The phrasing '30-Day Minimalist Returns' uses ambiguous brand-specific language instead of standard e-commerce terminology familiar to users.\",\"improvement_suggestion\":\"Change the label to standard terminology like '30-Day Free Returns' or 'Easy 30-Day Returns'.\",\"severity\":1},{\"violated_heuristic\":\"H8 — Aesthetic and Minimalist Design\",\"interface_element\":\"Footer links and secondary summary text\",\"rationale\":\"The footer links and order summary subtext use very low-contrast light grey text on a light background, reducing legibility and visual hierarchy.\",\"improvement_suggestion\":\"Increase the text contrast ratio for all secondary labels and footer navigation items to improve legibility.\",\"severity\":2}]"
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Footer copyright text",
+            "rationale": "The logo in the header and footer is displayed as 'MODERN', whereas the copyright text in the footer reads '© 2024 ARKT MARKETPLACE. ALL RIGHTS RESERVED.' This brand mismatch creates confusion regarding the true identity of the web store.",
+            "improvement_suggestion": "Update the copyright notice to match the brand name used throughout the interface (e.g., '© 2024 MODERN. ALL RIGHTS RESERVED.').",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Order Summary tax line item",
+            "rationale": "The tax amount is listed as '$0.00' while the shipping line item states 'Calculated at Checkout'. Presenting tax as zero dollars gives a false impression of the true total before shipping/tax calculations take place.",
+            "improvement_suggestion": "Change the Tax line item text to 'Calculated at Checkout' or specify that tax will be determined after entering address information.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H1 — Visibility of System Status",
+            "interface_element": "Header navigation cart icon",
+            "rationale": " background icon for the cart in the top right header navigation does not show a item count badge, despite there being 2 items currently in the shopping bag.",
+            "improvement_suggestion": "Include a visible badge counter on the cart icon indicating the total number of items currently in the cart.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Footer copyright text\",\n    \"rationale\": \"The logo in the header and footer is displayed as 'MODERN', whereas the copyright text in the footer reads '© 2024 ARKT MARKETPLACE. ALL RIGHTS RESERVED.' This brand mismatch creates confusion regarding the true identity of the web store.\",\n    \"improvement_suggestion\": \"Update the copyright notice to match the brand name used throughout the interface (e.g., '© 2024 MODERN. ALL RIGHTS RESERVED.').\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H1 — Visibility of System Status\",\n    \"interface_element\": \"Order Summary tax line item\",\n    \"rationale\": \"The tax amount is listed as '$0.00' while the shipping line item states 'Calculated at Checkout'. Presenting tax as zero dollars gives a false impression of the true total before shipping/tax calculations take place.\",\n    \"improvement_suggestion\": \"Change the Tax line item text to 'Calculated at Checkout' or specify that tax will be determined after entering address information.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H1 — Visibility of System Status\",\n    \"interface_element\": \"Header navigation cart icon\",\n    \"rationale\": \" background icon for the cart in the top right header navigation does not show a item count badge, despite there being 2 items currently in the shopping bag.\",\n    \"improvement_suggestion\": \"Include a visible badge counter on the cart icon indicating the total number of items currently in the cart.\",\n    \"severity\": 1\n  }\n]"
+      }
+    },
+    "12": {
+      "Zero-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H5 — Error Prevention",
+            "interface_element": "Pagination controls (Previous page arrow)",
+            "rationale": "The left arrow button for navigating to the previous page is visually active even though the user is currently on page 1, creating an error-prone condition for an impossible action.",
+            "improvement_suggestion": "Disable the previous page arrow button visually and functionally when the current page is page 1.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Product image for Stealth Leather Jacket",
+            "rationale": "The Stealth Leather Jacket uses an extreme close-up crop of the garment detail, while all other catalog product cards display the entire product framing, breaking layout consistency.",
+            "improvement_suggestion": "Standardize product card imagery so all items use consistent full-garment framing.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Header branding vs. Footer copyright text",
+            "rationale": "The website header displays the brand name 'MODERN', while the footer copyright references 'ARKT MARKETPLACE', creating inconsistent brand identity across the site.",
+            "improvement_suggestion": "Align footer copyright information with the main header brand name 'MODERN'.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Sidebar Exclusive Drops and Footer Newsletter forms",
+            "rationale": "The interface presents two redundant email signup forms on the same page—'EXCLUSIVE DROPS' in the sidebar and 'NEWSLETTER' in the footer—adding unnecessary clutter.",
+            "improvement_suggestion": "Remove the sidebar email submission field and retain only the main footer newsletter subscription module.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Colorway filter swatches in left sidebar",
+            "rationale": "The color filter swatches rely strictly on unlabeled visual color circles without text labels, forcing users to visually interpret or guess the exact color names.",
+            "improvement_suggestion": "Include explicit text labels alongside color swatches to clarify color options.",
+            "severity": 2
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H5 — Error Prevention\",\n    \"interface_element\": \"Pagination controls (Previous page arrow)\",\n    \"rationale\": \"The left arrow button for navigating to the previous page is visually active even though the user is currently on page 1, creating an error-prone condition for an impossible action.\",\n    \"improvement_suggestion\": \"Disable the previous page arrow button visually and functionally when the current page is page 1.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Product image for Stealth Leather Jacket\",\n    \"rationale\": \"The Stealth Leather Jacket uses an extreme close-up crop of the garment detail, while all other catalog product cards display the entire product framing, breaking layout consistency.\",\n    \"improvement_suggestion\": \"Standardize product card imagery so all items use consistent full-garment framing.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Header branding vs. Footer copyright text\",\n    \"rationale\": \"The website header displays the brand name 'MODERN', while the footer copyright references 'ARKT MARKETPLACE', creating inconsistent brand identity across the site.\",\n    \"improvement_suggestion\": \"Align footer copyright information with the main header brand name 'MODERN'.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Sidebar Exclusive Drops and Footer Newsletter forms\",\n    \"rationale\": \"The interface presents two redundant email signup forms on the same page—'EXCLUSIVE DROPS' in the sidebar and 'NEWSLETTER' in the footer—adding unnecessary clutter.\",\n    \"improvement_suggestion\": \"Remove the sidebar email submission field and retain only the main footer newsletter subscription module.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Colorway filter swatches in left sidebar\",\n    \"rationale\": \"The color filter swatches rely strictly on unlabeled visual color circles without text labels, forcing users to visually interpret or guess the exact color names.\",\n    \"improvement_suggestion\": \"Include explicit text labels alongside color swatches to clarify color options.\",\n    \"severity\": 2\n  }\n]"
+      },
+      "Few-shot": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Product card technical specifications",
+            "rationale": "Each product card displays a detailed technical specification paragraph in small text below the price, cluttering the card layout and overwhelming users with non-essential information during catalog browsing.",
+            "improvement_suggestion": "Move long technical specification details to the product detail page and keep product grid cards minimal.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Product status and shipping badges",
+            "rationale": "Shipping and status labels use inconsistent positioning and styling across cards; for instance, 'INSURED' appears as a dark badge on the image for one item but as green text on another, and 'READY TO SHIP' is phrased differently as 'READY' on another card.",
+            "improvement_suggestion": "Standardize the placement, typography, and visual container style for all shipping and status badges across the product grid.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Footer copyright text",
+            "rationale": "The header and footer present the brand name as 'MODERN', but the footer copyright line refers to 'ARKT MARKETPLACE', creating inconsistent branding.",
+            "improvement_suggestion": "Align the copyright text name with the primary brand name displayed in the site header.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "Colorway filter swatches",
+            "rationale": "The sidebar color filter presents unlabeled color circles, requiring users to rely on visual recognition of subtle color nuances without explicit text labels.",
+            "improvement_suggestion": "Provide text labels next to color swatches to clearly identify each color choice.",
+            "severity": 1
+          }
+        ],
+        "error": null,
+        "raw_response": "[\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Product card technical specifications\",\n    \"rationale\": \"Each product card displays a detailed technical specification paragraph in small text below the price, cluttering the card layout and overwhelming users with non-essential information during catalog browsing.\",\n    \"improvement_suggestion\": \"Move long technical specification details to the product detail page and keep product grid cards minimal.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Product status and shipping badges\",\n    \"rationale\": \"Shipping and status labels use inconsistent positioning and styling across cards; for instance, 'INSURED' appears as a dark badge on the image for one item but as green text on another, and 'READY TO SHIP' is phrased differently as 'READY' on another card.\",\n    \"improvement_suggestion\": \"Standardize the placement, typography, and visual container style for all shipping and status badges across the product grid.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Footer copyright text\",\n    \"rationale\": \"The header and footer present the brand name as 'MODERN', but the footer copyright line refers to 'ARKT MARKETPLACE', creating inconsistent branding.\",\n    \"improvement_suggestion\": \"Align the copyright text name with the primary brand name displayed in the site header.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Colorway filter swatches\",\n    \"rationale\": \"The sidebar color filter presents unlabeled color circles, requiring users to rely on visual recognition of subtle color nuances without explicit text labels.\",\n    \"improvement_suggestion\": \"Provide text labels next to color swatches to clearly identify each color choice.\",\n    \"severity\": 1\n  }\n]"
+      },
+      "Chain-of-thought": {
+        "status": "success",
+        "findings": [
+          {
+            "violated_heuristic": "H4 — Consistency and Standards",
+            "interface_element": "Top main navigation bar and page title",
+            "rationale": " In the top navigation bar, 'Essentials' is visually highlighted with blue text and an underline, whereas the breadcrumb and section header state 'ARCHIVE COLLECTION'. 'Archive' exists as a separate, unselected navigation item in the top header, creating contradictory spatial indicators.",
+            "improvement_suggestion": "Align the top navigation active state to highlight 'Archive' when viewing the Archive Collection section.",
+            "severity": 2
+          },
+          {
+            "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+            "interface_element": "Availability badge on the 'Archive Heavy Tee' product card",
+            "rationale": "The status badge at the bottom right of the 'Archive Heavy Tee' product card displays truncated text ('READY') due to insufficient horizontal space, rendering the label incomplete compared to standard tags like 'READY TO SHIP'.",
+            "improvement_suggestion": "Adjust badge padding, text size, or container width so that status labels display fully without clipping.",
+            "severity": 1
+          },
+          {
+            "violated_heuristic": "H6 — Recognition Rather Than Recall",
+            "interface_element": "COLORWAY filter swatches in the left sidebar",
+            "rationale": "The color filter swatches are presented solely as visual circular icons without textual labels or color names, forcing users to guess the exact shade or name of the color filter.",
+            "improvement_suggestion": "Include textual color labels next to or below each swatch to clearly identify colors for all users.",
+            "severity": 2
+          }
+        ],
+        "error": null,
+        "raw_response": "[{\"violated_heuristic\":\"H4 — Consistency and Standards\",\"interface_element\":\"Top main navigation bar and page title\",\"rationale\":\" In the top navigation bar, 'Essentials' is visually highlighted with blue text and an underline, whereas the breadcrumb and section header state 'ARCHIVE COLLECTION'. 'Archive' exists as a separate, unselected navigation item in the top header, creating contradictory spatial indicators.\",\"improvement_suggestion\":\"Align the top navigation active state to highlight 'Archive' when viewing the Archive Collection section.\",\"severity\":2},{\"violated_heuristic\":\"H8 — Aesthetic and Minimalist Design\",\"interface_element\":\"Availability badge on the 'Archive Heavy Tee' product card\",\"rationale\":\"The status badge at the bottom right of the 'Archive Heavy Tee' product card displays truncated text ('READY') due to insufficient horizontal space, rendering the label incomplete compared to standard tags like 'READY TO SHIP'.\",\"improvement_suggestion\":\"Adjust badge padding, text size, or container width so that status labels display fully without clipping.\",\"severity\":1},{\"violated_heuristic\":\"H6 — Recognition Rather Than Recall\",\"interface_element\":\"COLORWAY filter swatches in the left sidebar\",\"rationale\":\"The color filter swatches are presented solely as visual circular icons without textual labels or color names, forcing users to guess the exact shade or name of the color filter.\",\"improvement_suggestion\":\"Include textual color labels next to or below each swatch to clearly identify colors for all users.\",\"severity\":2}]"
+      }
+    }
+  }
+}

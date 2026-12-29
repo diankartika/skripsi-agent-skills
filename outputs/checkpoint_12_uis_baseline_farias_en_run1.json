@@ -1,0 +1,695 @@
+{
+  "config": {
+    "model": "gpt-5.4",
+    "endpoint": "chat.completions",
+    "temperature": 0,
+    "max_completion_tokens": 2048,
+    "image_detail": "high",
+    "max_width": 1280,
+    "reasoning_effort": "not set (default)",
+    "structured_outputs": false,
+    "prompt_language": "en (translation of Farias pt-BR prompts; all other settings identical)",
+    "openai_sdk": "3.50.0",
+    "python": "3.11.14"
+  },
+  "resultados": {
+    "01": {
+      "Zero-shot": [
+        {
+          "violated_heuristic": "H1 — Visibility of System Status",
+          "interface_element": "Shopping bag icon with a small numeric badge in the top-right header",
+          "rationale": "The badge is very small and visually cramped against the icon, making the current cart status harder to notice at a glance.",
+          "improvement_suggestion": "Increase the size and contrast of the badge and add more spacing around it so the cart quantity is immediately visible.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Header utility icons for search, account, and shopping bag",
+          "rationale": "These actions are represented only by icons without visible text labels, so users must rely on prior familiarity with the symbols to recognize their meaning.",
+          "improvement_suggestion": "Add visible text labels or pair icons with short labels to reduce interpretation effort.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Hero section with large background image and overlaid promotional text",
+          "rationale": "The oversized decorative image dominates the page and pushes product browsing content further down, giving more visual weight to decoration than to actionable shopping content.",
+          "improvement_suggestion": "Reduce the hero height or rebalance the layout so key shopping content and product discovery are more prominent above the fold.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H10 — Help and Documentation",
+          "interface_element": "Page-wide navigation and footer areas",
+          "rationale": "No visible help, FAQ, customer assistance entry point, or support guidance is presented beyond basic contact and policy links, which may make it harder for users to find task-oriented help.",
+          "improvement_suggestion": "Include a clearly labeled Help or FAQ link in the header or footer to provide direct access to shopping assistance and common questions.",
+          "severity": 1
+        }
+      ],
+      "Few-shot": [
+        {
+          "violated_heuristic": "H4 — Consistency and Standards",
+          "interface_element": "Top navigation and product section labels",
+          "rationale": "The interface mixes category naming patterns such as 'Categories', 'Featured Pieces', 'View All Products', 'New Arrivals', and collection labels in different structures, which can make the information architecture feel less standardized and predictable.",
+          "improvement_suggestion": "Use a more consistent labeling system for navigation and catalog sections, such as aligning all labels around either product categories, collections, or shopping actions.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Header utility icons for search, account, and cart",
+          "rationale": "The icons in the top-right corner are presented without text labels, requiring users to rely on icon recognition alone. While common, this still increases interpretation effort, especially for less experienced users.",
+          "improvement_suggestion": "Add visible text labels or clearer supporting cues for the utility icons, particularly for account and cart functions.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Homepage hero section",
+          "rationale": "The hero image occupies a very large portion of the page height, pushing product content further down and giving more prominence to decorative imagery than immediately actionable shopping content.",
+          "improvement_suggestion": "Reduce the hero section height or bring featured products and shopping options higher on the page to balance branding with task-focused content.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H10 — Help and Documentation",
+          "interface_element": "Global page layout and footer links",
+          "rationale": "No clearly visible help, FAQ, or customer assistance entry point is present in the main interface. Although support links exist in the footer, there is no explicit documentation or help resource surfaced for users needing guidance.",
+          "improvement_suggestion": "Add a clearly labeled Help or FAQ link in a more prominent location, such as the header or support section, to make assistance easier to find.",
+          "severity": 1
+        }
+      ],
+      "Chain-of-thought": [
+        {
+          "violated_heuristic": "H1 — Visibility of System Status",
+          "interface_element": "Header icons for search, account, and shopping bag",
+          "rationale": "The shopping bag shows a numeric badge, but the search and account icons rely only on symbols with no visible labels or status text. This makes the current state and purpose of these controls less explicit at a glance, especially compared with the bag icon that provides visible feedback.",
+          "improvement_suggestion": "Add visible text labels or clearer status indicators for header utility icons, or provide a more explicit visual treatment that communicates each control's purpose consistently.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H4 — Consistency and Standards",
+          "interface_element": "Primary navigation and product browsing links",
+          "rationale": "The interface mixes category labels such as \"Categories,\" \"New Arrivals,\" and \"Best Sellers\" with a separate link labeled \"View All Products.\" These labels suggest overlapping ways of browsing products but use different naming conventions, which can make the information architecture feel inconsistent.",
+          "improvement_suggestion": "Standardize navigation terminology so browsing options follow a consistent pattern, such as using category-based labels throughout or clearly distinguishing featured filters from full catalog access.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Icon-only controls in the top-right header and bottom-left social links",
+          "rationale": "Several controls are presented only as icons without visible text labels. Users must recognize or remember what each symbol means, which increases cognitive load compared with labeled controls.",
+          "improvement_suggestion": "Add visible labels next to icons or use more explicit icon-plus-text combinations for utility and social actions.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Hero section with large background image behind headline, description, and buttons",
+          "rationale": "The oversized decorative image dominates the screen and competes with the main promotional message and calls to action. This reduces content efficiency by requiring users to visually parse text over a highly prominent visual.",
+          "improvement_suggestion": "Reduce the visual dominance of the hero image or increase separation between imagery and text so the primary message and actions stand out more clearly.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H10 — Help and Documentation",
+          "interface_element": "Overall page footer and main navigation",
+          "rationale": "The visible interface includes shopping, company, and support links, but there is no clearly identifiable help center, FAQ, or guidance area for users who may need assistance understanding how to shop or use the site.",
+          "improvement_suggestion": "Add a clearly labeled help or FAQ entry in the header or footer to provide accessible documentation and guidance.",
+          "severity": 1
+        }
+      ]
+    },
+    "02": {
+      "Zero-shot": [
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Color selection swatches under 'Select Color'",
+          "rationale": "The color options are shown only as unlabeled circles. Users must infer or remember what each swatch represents, and the selected option is not identified with a visible text label.",
+          "improvement_suggestion": "Add visible color names next to or below each swatch, and show the currently selected color in text.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H4 — Consistency and Standards",
+          "interface_element": "Selected size option 'US 9' compared with the other size buttons",
+          "rationale": "The selected size is styled as a solid black button while the other sizes are outlined, but there is no accompanying label or standard selection indicator such as a checkmark. This relies heavily on visual styling alone and may not be immediately clear to all users.",
+          "improvement_suggestion": "Use a more explicit selected-state treatment, such as a checkmark, stronger border, or text label indicating the chosen size.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Product image gallery area",
+          "rationale": "The page presents several large product images stacked vertically, including a lifestyle image that occupies substantial space. This pushes key purchasing information and reviews farther down and creates visual competition with the primary buying controls.",
+          "improvement_suggestion": "Reduce the visual dominance of secondary images or organize them in a more compact gallery so product details and actions remain more prominent.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H10 — Help and Documentation",
+          "interface_element": "Product detail and purchase area",
+          "rationale": "Aside from a small 'Size Guide' link, there is no clearly visible help content near the purchase controls for common shopping questions such as shipping, returns, materials care, or fit guidance.",
+          "improvement_suggestion": "Provide clearly visible support links or concise help sections near the buying area for sizing, shipping, returns, and product care.",
+          "severity": 1
+        }
+      ],
+      "Few-shot": [
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Color selection swatches",
+          "rationale": "The available colors are shown only as unlabeled circles, so users must infer or remember what each swatch represents without explicit text labels.",
+          "improvement_suggestion": "Add visible color names next to or below each swatch, or include text labels directly associated with each option.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H4 — Consistency and Standards",
+          "interface_element": "Selected color swatch indicator",
+          "rationale": "The selected black color uses a double-ring outline, while the selected size uses a filled black button. Using different selection styles for similar option groups can make state recognition less consistent.",
+          "improvement_suggestion": "Use a more consistent visual pattern for selected states across product options, such as a shared border, fill, or checkmark treatment.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Product media gallery",
+          "rationale": "The page shows several large product images stacked vertically, including a lifestyle photo, which pushes key purchasing information further down and creates visual imbalance between content and decision-making controls.",
+          "improvement_suggestion": "Reduce the vertical footprint of the gallery or organize secondary images in a more compact layout so core product details remain more prominent.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H10 — Help and Documentation",
+          "interface_element": "Size selection area",
+          "rationale": "A 'Size Guide' link is present, but it is very small and visually subdued compared with nearby controls, making help content less discoverable at the moment users may need it.",
+          "improvement_suggestion": "Increase the prominence of the Size Guide link through stronger contrast, larger text, or clearer placement near the size label.",
+          "severity": 1
+        }
+      ],
+      "Chain-of-thought": [
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Color selection swatches",
+          "rationale": "The available colors are shown only as unlabeled circular swatches. Users must infer or remember what each color represents without visible text labels, which increases cognitive effort and can create ambiguity, especially when colors are similar.",
+          "improvement_suggestion": "Add visible color names next to or below each swatch, or include the selected color name in the interface near the selector.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H4 — Consistency and Standards",
+          "interface_element": "Selected size option (US 9) compared with other size buttons",
+          "rationale": "The selected size is shown with a dark filled button while the selected color uses a bordered swatch style. Using different selection indicators for similar choice controls reduces consistency and makes the interface harder to scan.",
+          "improvement_suggestion": "Use a more consistent visual pattern for selected states across option selectors, such as a shared highlight, border, checkmark, or fill treatment.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Product image gallery on the left side",
+          "rationale": "The gallery includes a very large main image and multiple additional images stacked below, causing the visual emphasis to remain heavily on imagery while pushing key purchase information lower in the page flow. This creates imbalance and adds visual weight that competes with core decision-making content.",
+          "improvement_suggestion": "Reduce the vertical footprint of the image area or organize thumbnails more compactly so product details, options, and supporting information remain more balanced on screen.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H10 — Help and Documentation",
+          "interface_element": "Product purchase area",
+          "rationale": "Aside from a small 'Size Guide' link, there is no clearly visible supporting help near the purchase decision area for common shopping questions such as shipping, returns, fit, or materials care. Users may need guidance at this stage, but it is not prominently available in context.",
+          "improvement_suggestion": "Provide concise, clearly visible help links or expandable guidance near the product options for fit, returns, shipping, and care information.",
+          "severity": 1
+        }
+      ]
+    },
+    "03": {
+      "Zero-shot": [
+        {
+          "violated_heuristic": "H4 — Consistency and Standards",
+          "interface_element": "Cart item count in the header badge versus item quantities and summary count",
+          "rationale": "The header cart badge shows 3, while the order summary states Subtotal (4 items) and the visible quantities across products add up to 4. Conflicting counts for the same cart content create inconsistency and make users unsure which number is correct.",
+          "improvement_suggestion": "Ensure all cart count indicators use the same calculation and display the same number across the header, cart list, and order summary.",
+          "severity": 3
+        },
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Payment method icons below 'Secure encrypted checkout'",
+          "rationale": "The small monochrome payment icons are difficult to recognize at a glance and do not include text labels. Users may need to rely on prior knowledge or guess which payment methods are supported.",
+          "improvement_suggestion": "Use clearer, more recognizable brand icons and/or add short text labels for supported payment methods.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Promo code field and Apply button in the order summary",
+          "rationale": "The promo code section adds a secondary task directly in the primary checkout area, increasing visual competition with the main action button. This can distract users from completing checkout.",
+          "improvement_suggestion": "De-emphasize the promo code section visually or place it in a collapsible area so the primary checkout action remains the dominant focus.",
+          "severity": 1
+        }
+      ],
+      "Few-shot": [
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Top-left hamburger icon and top-right search/cart icons",
+          "rationale": "The header relies on unlabeled icons for key actions, requiring users to recall their meaning instead of recognizing them from explicit labels.",
+          "improvement_suggestion": "Add visible text labels or tooltips alongside the icons, especially for primary navigation and utility actions.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Payment/security icon row beneath the checkout button",
+          "rationale": "The small monochrome payment icons are visually ambiguous and compete for attention without clearly communicating useful information at this stage.",
+          "improvement_suggestion": "Either remove the icon row or replace it with clearer, labeled payment method indicators that provide obvious value.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H4 — Consistency and Standards",
+          "interface_element": "Product detail formatting across cart items",
+          "rationale": "Different items present secondary details using different attribute patterns such as 'Size | Color', 'Movement | Case', and 'Material | Color', which makes scanning less uniform across the list.",
+          "improvement_suggestion": "Standardize the presentation of product attributes with a consistent structure and labeling pattern across all cart items.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H5 — Error Prevention",
+          "interface_element": "Trash/delete icons on each cart item",
+          "rationale": "The delete action is represented only by a small icon placed near product content, which increases the risk of accidental removal because the destructive action is not strongly differentiated.",
+          "improvement_suggestion": "Make the remove action more explicit with a labeled button or clearer separation and emphasis for destructive actions.",
+          "severity": 2
+        }
+      ],
+      "Chain-of-thought": [
+        {
+          "violated_heuristic": "H4 — Consistency and Standards",
+          "interface_element": "Cart item count in the order summary versus visible cart items",
+          "rationale": "The order summary shows \"Subtotal (4 items)\", but only three product rows are visible in the cart. Although one item has quantity 2, the interface mixes item rows and unit counts without making that distinction explicit, which can cause users to question whether the count is correct.",
+          "improvement_suggestion": "Clarify the counting convention by labeling it explicitly, such as \"4 units\" or \"3 products, 4 items,\" so the summary matches the visible structure of the cart.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Payment method icons below \"Secure encrypted checkout\"",
+          "rationale": "The payment icons are small and visually ambiguous, making it hard to recognize which payment methods are accepted at a glance. Users may need to rely on prior knowledge or guesswork instead of immediate recognition.",
+          "improvement_suggestion": "Use clearer, larger, and more recognizable payment brand logos or add text labels for the supported payment methods.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Promo code field and Apply button in the order summary",
+          "rationale": "The promo code section is given prominent space in a critical checkout area, even though it is secondary to completing the purchase. This can distract users from the primary action and add unnecessary visual competition near the checkout button.",
+          "improvement_suggestion": "Reduce the visual prominence of the promo code section, for example by placing it in a collapsible area or styling it more subtly than the primary checkout action.",
+          "severity": 1
+        }
+      ]
+    },
+    "04": {
+      "Zero-shot": [
+        {
+          "violated_heuristic": "H4 — Consistency and Standards",
+          "interface_element": "Filter controls in the left sidebar mixing square checkboxes for skin type and pill-shaped chips for needs",
+          "rationale": "Two different visual control styles are used for similar filtering functions without any visible explanation of why they behave differently. Users may have to wonder whether these controls support the same kind of selection or represent different interaction rules.",
+          "improvement_suggestion": "Use a more consistent filter pattern or add clearer visual cues that distinguish selection behavior, such as explicit labels, checked states, or section hints like single-select versus multi-select.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Top-right header icons without text labels",
+          "rationale": "The bag and user/account icons are presented without labels, requiring users to recognize their meaning from memory alone. This increases interpretation effort, especially for less experienced users or when icons are visually small.",
+          "improvement_suggestion": "Add short text labels, tooltips, or make the icons more explicit through stronger conventional styling and spacing.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Large decorative collection imagery dominating the main content area",
+          "rationale": "The page gives substantial space to oversized promotional images, while actionable shopping information such as product details, prices, or clear next steps is visually secondary. This can make the interface feel more decorative than task-focused.",
+          "improvement_suggestion": "Reduce the dominance of decorative imagery or balance it with clearer actionable content, such as visible category actions, product counts, or stronger calls to action near each collection.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H10 — Help and Documentation",
+          "interface_element": "Collections page and filter sidebar",
+          "rationale": "No visible help, guidance, or explanatory text is provided for how to use the filters or browse collections beyond the section headings. Users who are unsure how to narrow results or interpret the categories have no obvious on-screen assistance.",
+          "improvement_suggestion": "Provide concise help content such as a visible help link, filter guidance, or short explanatory text near the filtering controls.",
+          "severity": 1
+        }
+      ],
+      "Few-shot": [
+        {
+          "violated_heuristic": "H4 — Consistency and Standards",
+          "interface_element": "Filter controls in the left sidebar",
+          "rationale": "The sidebar mixes square checkbox controls for skin type with pill-shaped controls for needs, making similar filtering options appear to follow different interaction patterns.",
+          "improvement_suggestion": "Use a consistent control style for all filters, or clearly differentiate the groups with labels that explain why they behave differently.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Top-right header icons",
+          "rationale": "The cart and account actions are represented only by small icons without visible text labels, requiring users to recognize their meaning from memory.",
+          "improvement_suggestion": "Add text labels or make the icons more explicit and visually prominent to reduce reliance on icon recognition alone.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Social/media icons in the footer",
+          "rationale": "The footer shows several circular icons without text labels, so users must infer what each destination or action represents.",
+          "improvement_suggestion": "Add visible labels or tooltips-equivalent text in the interface near the icons to clarify their meaning.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Collections content area with large decorative product images",
+          "rationale": "The page gives substantial space to oversized imagery and irregular shapes, which pushes actionable filtering and category information into a more secondary role.",
+          "improvement_suggestion": "Reduce the visual dominance of decorative imagery and strengthen the hierarchy of actionable content such as categories and filters.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H1 — Visibility of System Status",
+          "interface_element": "Selected navigation item and filter state visibility",
+          "rationale": "Only the top navigation item appears visibly selected, while the filter chips and checkboxes shown in the sidebar do not present a clearly active state in the current view, making it harder to tell what is currently applied at a glance.",
+          "improvement_suggestion": "Use stronger selected-state styling for active filters, such as filled chips, checkmarks, or clearer contrast changes.",
+          "severity": 2
+        }
+      ],
+      "Chain-of-thought": [
+        {
+          "violated_heuristic": "H1 — Visibility of System Status",
+          "interface_element": "Filter sidebar with skin type checkboxes and need chips",
+          "rationale": "The sidebar presents selectable filtering controls, but there is no visible indication of any current selection or active filter state in the shown screen. Users cannot tell at a glance whether filters are applied.",
+          "improvement_suggestion": "Display clear selected states for filter options and show an active filters summary or count near the product collection area.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H4 — Consistency and Standards",
+          "interface_element": "Filter controls mixing square checkboxes and pill-shaped options",
+          "rationale": "Different visual control styles are used for similar filtering purposes in the same sidebar. This inconsistency can make users wonder whether the two groups behave differently or represent different interaction models.",
+          "improvement_suggestion": "Use a consistent control pattern for filters of the same type, or add clearer visual cues and labels to explain why the interaction differs.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Top-right header icons without text labels",
+          "rationale": "The cart and account-style icons are shown without labels. Users must rely on memory or interpretation of small symbols to understand their meaning.",
+          "improvement_suggestion": "Add visible text labels or more explicit icon treatments to improve immediate recognition.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Main collection page content area",
+          "rationale": "The page emphasizes large decorative imagery while showing very limited actionable product information in the main browsing area. The oversized visuals compete with task-relevant content such as product details, filtering feedback, or clearer paths to browse items.",
+          "improvement_suggestion": "Balance imagery with more directly useful browsing information, such as clearer category actions, visible product counts, or concise supporting details.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H10 — Help and Documentation",
+          "interface_element": "Page header and footer navigation",
+          "rationale": "No visible help, FAQ, support, or guidance entry point is present on the screen. Users who need assistance with browsing collections, filters, shipping, or account-related tasks have no obvious documentation access from this page.",
+          "improvement_suggestion": "Include a clearly labeled Help, FAQ, or Support link in the header or footer.",
+          "severity": 1
+        }
+      ]
+    },
+    "05": {
+      "Zero-shot": [
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Top-right header icons for cart/account",
+          "rationale": "The two small outline icons in the header appear without text labels, forcing users to recognize their meaning from the symbols alone. Their small size also makes identification less immediate.",
+          "improvement_suggestion": "Add visible text labels or increase icon clarity and size so users can identify each action more easily at a glance.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Hero banner text over the large leaf background image",
+          "rationale": "The hero section uses a detailed photographic background behind a translucent text panel, which reduces text prominence and creates visual competition between decorative imagery and the main message.",
+          "improvement_suggestion": "Increase contrast and separation between content and background by using a more opaque text container, darker overlay, or simpler background treatment.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H4 — Consistency and Standards",
+          "interface_element": "Mixed capitalization and labeling styles across navigation and section links",
+          "rationale": "The interface shows inconsistent text styling, such as title case in some navigation items and uppercase styling in links like \"VER TODOS\" and buttons. This inconsistency can make the interface feel less unified and predictable.",
+          "improvement_suggestion": "Standardize capitalization, label formatting, and typographic treatment for navigation links, buttons, and section actions across the page.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H5 — Error Prevention",
+          "interface_element": "Newsletter subscription field and submit button",
+          "rationale": "The email input appears with very low contrast and no clearly visible persistent label outside the field, which can increase the chance of entering the wrong information or misunderstanding the field's purpose.",
+          "improvement_suggestion": "Provide a clearly visible field label and improve contrast for the input text and boundary so the field purpose remains obvious and easier to use accurately.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H10 — Help and Documentation",
+          "interface_element": "Newsletter subscription section",
+          "rationale": "The subscription area presents an email field and action button but does not show any nearby explanatory help about what users will receive, expected frequency, or privacy reassurance. This leaves limited guidance for completing the task confidently.",
+          "improvement_suggestion": "Add brief supporting text near the form explaining the newsletter content, frequency, and privacy expectations.",
+          "severity": 1
+        }
+      ],
+      "Few-shot": [
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Newsletter email subscription field",
+          "rationale": "The email field appears to rely only on faint placeholder text inside the input and has no persistent visible label. Once the placeholder is overlooked, users have less immediate recognition of what information is expected.",
+          "improvement_suggestion": "Add a clearly visible external label such as \"Email\" above or beside the input, while keeping example text optional inside the field.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Hero section text over photographic background",
+          "rationale": "The large background image is visually dominant and competes with the introductory text and call-to-action. This reduces content clarity and makes the primary message less prominent.",
+          "improvement_suggestion": "Increase contrast and separation between text content and the background by using a stronger overlay, simplifying the image, or reducing background visual intensity.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Top navigation menu",
+          "rationale": "The navigation links are very small and visually understated relative to the available header space, making key actions less scannable than they should be on a landing page.",
+          "improvement_suggestion": "Increase the visual prominence of navigation items through larger text size, stronger contrast, or clearer spacing.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H4 — Consistency and Standards",
+          "interface_element": "Section headings and action labels across the page",
+          "rationale": "Different sections use noticeably different capitalization and visual treatment patterns for similar types of content and actions, which weakens consistency and makes the interface feel less standardized.",
+          "improvement_suggestion": "Define and apply a consistent style system for headings, labels, and action links across all sections.",
+          "severity": 1
+        }
+      ],
+      "Chain-of-thought": [
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Hero section text over the large leaf background image",
+          "rationale": "The detailed photographic background competes with the headline and supporting text. The translucent card improves separation somewhat, but the busy image still reduces visual clarity and makes the main message harder to scan quickly.",
+          "improvement_suggestion": "Increase contrast between text and background by using a more opaque content panel, darkening or blurring the image behind the text, or simplifying the hero background.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Top-right header icons without visible labels",
+          "rationale": "The small standalone icons rely on users recognizing their meaning without textual support. This increases interpretation effort, especially when the icons are subtle and visually small.",
+          "improvement_suggestion": "Add visible text labels, tooltips, or make the icons more distinctive and larger so their purpose is immediately recognizable.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H4 — Consistency and Standards",
+          "interface_element": "Mixed visual treatment of clickable elements across the page",
+          "rationale": "Some actions appear as filled buttons, while others such as 'VER TODOS' and footer links appear as plain text with minimal visual affordance. This inconsistency makes it less clear which elements are interactive and how actions are prioritized.",
+          "improvement_suggestion": "Apply a more consistent styling system for interactive elements, with clear distinctions between primary actions, secondary actions, and navigational links.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H5 — Error Prevention",
+          "interface_element": "Newsletter email subscription field",
+          "rationale": "The email input appears with only placeholder text and no persistent visible label or guidance. If users misinterpret the field or the placeholder becomes less noticeable, they may enter incorrect information or hesitate about what is expected.",
+          "improvement_suggestion": "Provide a persistent field label such as 'Email address' and optional helper text indicating what will happen after subscribing.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Numbered card '01' in the ritual section",
+          "rationale": "The isolated number suggests a sequence, but no other visible numbered steps are shown nearby. Users must infer what the number refers to, which weakens immediate comprehension of the content structure.",
+          "improvement_suggestion": "Clarify the sequence by showing all steps together, adding a visible step label such as 'Step 1', or removing the numbering if no full sequence is presented.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H10 — Help and Documentation",
+          "interface_element": "Overall page support and guidance options",
+          "rationale": "The interface shows navigation, promotional content, and footer links, but there is no clearly visible help, FAQ, or guidance entry point for users who may need assistance understanding products, rituals, or subscription actions.",
+          "improvement_suggestion": "Add a clearly visible help or FAQ link in the header or footer, and provide contextual guidance near key tasks such as product exploration and newsletter signup.",
+          "severity": 1
+        }
+      ]
+    },
+    "06": {
+      "Zero-shot": [
+        {
+          "violated_heuristic": "H6 — Recognition Rather Than Recall",
+          "interface_element": "Top navigation menu items ('Skin', 'Body', 'Hair', 'Rituals', 'About Us') displayed in very small text",
+          "rationale": "The navigation labels are difficult to read at a glance because of their very small size, which increases the effort required to identify available sections.",
+          "improvement_suggestion": "Increase the font size and visual prominence of the navigation labels so users can recognize options more easily.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H4 — Consistency and Standards",
+          "interface_element": "Cards in the 'Processo Ético e Transparente' section",
+          "rationale": "Only the middle card is filled with a dark green background while the other cards use a light background, but there is no visible explanation for this different treatment. This inconsistency may make users wonder whether the middle card has a different meaning or status.",
+          "improvement_suggestion": "Use a consistent visual style for cards with the same role, or add a clear visible indicator explaining why one card is emphasized.",
+          "severity": 2
+        },
+        {
+          "violated_heuristic": "H8 — Aesthetic and Minimalist Design",
+          "interface_element": "Large vertical spacing and oversized decorative imagery throughout the page",
+          "rationale": "The page uses substantial empty space and large images between content blocks, which can dilute focus and make key information less immediately accessible on screen.",
+          "improvement_suggestion": "Reduce excessive spacing and balance decorative imagery with content density so important information is easier to scan.",
+          "severity": 1
+        },
+        {
+          "violated_heuristic": "H10 — Help and Documentation",
+          "interface_element": "Entire page layout",
+          "rationale": "No visible help, FAQ, support entry point, or explanatory guidance is present in the interface beyond a contact email in the footer. Users needing assistance have no clearly accessible documentation on the page.",
+          "improvement_suggestion": "Add a visible help or FAQ link, or provide contextual guidance for users who need more information about products, ingredients, or processes.",
+          "severity": 1
+        }
+      ]
+    }
+  },
+  "log": {
+    "01": {
+      "Zero-shot": {
+        "raw": "[\n  {\n    \"violated_heuristic\": \"H1 — Visibility of System Status\",\n    \"interface_element\": \"Shopping bag icon with a small numeric badge in the top-right header\",\n    \"rationale\": \"The badge is very small and visually cramped against the icon, making the current cart status harder to notice at a glance.\",\n    \"improvement_suggestion\": \"Increase the size and contrast of the badge and add more spacing around it so the cart quantity is immediately visible.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Header utility icons for search, account, and shopping bag\",\n    \"rationale\": \"These actions are represented only by icons without visible text labels, so users must rely on prior familiarity with the symbols to recognize their meaning.\",\n    \"improvement_suggestion\": \"Add visible text labels or pair icons with short labels to reduce interpretation effort.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Hero section with large background image and overlaid promotional text\",\n    \"rationale\": \"The oversized decorative image dominates the page and pushes product browsing content further down, giving more visual weight to decoration than to actionable shopping content.\",\n    \"improvement_suggestion\": \"Reduce the hero height or rebalance the layout so key shopping content and product discovery are more prominent above the fold.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H10 — Help and Documentation\",\n    \"interface_element\": \"Page-wide navigation and footer areas\",\n    \"rationale\": \"No visible help, FAQ, customer assistance entry point, or support guidance is presented beyond basic contact and policy links, which may make it harder for users to find task-oriented help.\",\n    \"improvement_suggestion\": \"Include a clearly labeled Help or FAQ link in the header or footer to provide direct access to shopping assistance and common questions.\",\n    \"severity\": 1\n  }\n]",
+        "finish_reason": "stop",
+        "model_returned": "gpt-5.4-2026-03-05",
+        "prompt_tokens": 2448,
+        "completion_tokens": 441,
+        "reasoning_tokens": 0,
+        "error": null
+      },
+      "Few-shot": {
+        "raw": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Top navigation and product section labels\",\n    \"rationale\": \"The interface mixes category naming patterns such as 'Categories', 'Featured Pieces', 'View All Products', 'New Arrivals', and collection labels in different structures, which can make the information architecture feel less standardized and predictable.\",\n    \"improvement_suggestion\": \"Use a more consistent labeling system for navigation and catalog sections, such as aligning all labels around either product categories, collections, or shopping actions.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Header utility icons for search, account, and cart\",\n    \"rationale\": \"The icons in the top-right corner are presented without text labels, requiring users to rely on icon recognition alone. While common, this still increases interpretation effort, especially for less experienced users.\",\n    \"improvement_suggestion\": \"Add visible text labels or clearer supporting cues for the utility icons, particularly for account and cart functions.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Homepage hero section\",\n    \"rationale\": \"The hero image occupies a very large portion of the page height, pushing product content further down and giving more prominence to decorative imagery than immediately actionable shopping content.\",\n    \"improvement_suggestion\": \"Reduce the hero section height or bring featured products and shopping options higher on the page to balance branding with task-focused content.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H10 — Help and Documentation\",\n    \"interface_element\": \"Global page layout and footer links\",\n    \"rationale\": \"No clearly visible help, FAQ, or customer assistance entry point is present in the main interface. Although support links exist in the footer, there is no explicit documentation or help resource surfaced for users needing guidance.\",\n    \"improvement_suggestion\": \"Add a clearly labeled Help or FAQ link in a more prominent location, such as the header or support section, to make assistance easier to find.\",\n    \"severity\": 1\n  }\n]",
+        "finish_reason": "stop",
+        "model_returned": "gpt-5.4-2026-03-05",
+        "prompt_tokens": 2645,
+        "completion_tokens": 481,
+        "reasoning_tokens": 0,
+        "error": null
+      },
+      "Chain-of-thought": {
+        "raw": "[\n  {\n    \"violated_heuristic\": \"H1 — Visibility of System Status\",\n    \"interface_element\": \"Header icons for search, account, and shopping bag\",\n    \"rationale\": \"The shopping bag shows a numeric badge, but the search and account icons rely only on symbols with no visible labels or status text. This makes the current state and purpose of these controls less explicit at a glance, especially compared with the bag icon that provides visible feedback.\",\n    \"improvement_suggestion\": \"Add visible text labels or clearer status indicators for header utility icons, or provide a more explicit visual treatment that communicates each control's purpose consistently.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Primary navigation and product browsing links\",\n    \"rationale\": \"The interface mixes category labels such as \\\"Categories,\\\" \\\"New Arrivals,\\\" and \\\"Best Sellers\\\" with a separate link labeled \\\"View All Products.\\\" These labels suggest overlapping ways of browsing products but use different naming conventions, which can make the information architecture feel inconsistent.\",\n    \"improvement_suggestion\": \"Standardize navigation terminology so browsing options follow a consistent pattern, such as using category-based labels throughout or clearly distinguishing featured filters from full catalog access.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Icon-only controls in the top-right header and bottom-left social links\",\n    \"rationale\": \"Several controls are presented only as icons without visible text labels. Users must recognize or remember what each symbol means, which increases cognitive load compared with labeled controls.\",\n    \"improvement_suggestion\": \"Add visible labels next to icons or use more explicit icon-plus-text combinations for utility and social actions.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Hero section with large background image behind headline, description, and buttons\",\n    \"rationale\": \"The oversized decorative image dominates the screen and competes with the main promotional message and calls to action. This reduces content efficiency by requiring users to visually parse text over a highly prominent visual.\",\n    \"improvement_suggestion\": \"Reduce the visual dominance of the hero image or increase separation between imagery and text so the primary message and actions stand out more clearly.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H10 — Help and Documentation\",\n    \"interface_element\": \"Overall page footer and main navigation\",\n    \"rationale\": \"The visible interface includes shopping, company, and support links, but there is no clearly identifiable help center, FAQ, or guidance area for users who may need assistance understanding how to shop or use the site.\",\n    \"improvement_suggestion\": \"Add a clearly labeled help or FAQ entry in the header or footer to provide accessible documentation and guidance.\",\n    \"severity\": 1\n  }\n]",
+        "finish_reason": "stop",
+        "model_returned": "gpt-5.4-2026-03-05",
+        "prompt_tokens": 2546,
+        "completion_tokens": 637,
+        "reasoning_tokens": 0,
+        "error": null
+      }
+    },
+    "02": {
+      "Zero-shot": {
+        "raw": "[\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Color selection swatches under 'Select Color'\",\n    \"rationale\": \"The color options are shown only as unlabeled circles. Users must infer or remember what each swatch represents, and the selected option is not identified with a visible text label.\",\n    \"improvement_suggestion\": \"Add visible color names next to or below each swatch, and show the currently selected color in text.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Selected size option 'US 9' compared with the other size buttons\",\n    \"rationale\": \"The selected size is styled as a solid black button while the other sizes are outlined, but there is no accompanying label or standard selection indicator such as a checkmark. This relies heavily on visual styling alone and may not be immediately clear to all users.\",\n    \"improvement_suggestion\": \"Use a more explicit selected-state treatment, such as a checkmark, stronger border, or text label indicating the chosen size.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Product image gallery area\",\n    \"rationale\": \"The page presents several large product images stacked vertically, including a lifestyle image that occupies substantial space. This pushes key purchasing information and reviews farther down and creates visual competition with the primary buying controls.\",\n    \"improvement_suggestion\": \"Reduce the visual dominance of secondary images or organize them in a more compact gallery so product details and actions remain more prominent.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H10 — Help and Documentation\",\n    \"interface_element\": \"Product detail and purchase area\",\n    \"rationale\": \"Aside from a small 'Size Guide' link, there is no clearly visible help content near the purchase controls for common shopping questions such as shipping, returns, materials care, or fit guidance.\",\n    \"improvement_suggestion\": \"Provide clearly visible support links or concise help sections near the buying area for sizing, shipping, returns, and product care.\",\n    \"severity\": 1\n  }\n]",
+        "finish_reason": "stop",
+        "model_returned": "gpt-5.4-2026-03-05",
+        "prompt_tokens": 2088,
+        "completion_tokens": 488,
+        "reasoning_tokens": 0,
+        "error": null
+      },
+      "Few-shot": {
+        "raw": "[\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Color selection swatches\",\n    \"rationale\": \"The available colors are shown only as unlabeled circles, so users must infer or remember what each swatch represents without explicit text labels.\",\n    \"improvement_suggestion\": \"Add visible color names next to or below each swatch, or include text labels directly associated with each option.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Selected color swatch indicator\",\n    \"rationale\": \"The selected black color uses a double-ring outline, while the selected size uses a filled black button. Using different selection styles for similar option groups can make state recognition less consistent.\",\n    \"improvement_suggestion\": \"Use a more consistent visual pattern for selected states across product options, such as a shared border, fill, or checkmark treatment.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Product media gallery\",\n    \"rationale\": \"The page shows several large product images stacked vertically, including a lifestyle photo, which pushes key purchasing information further down and creates visual imbalance between content and decision-making controls.\",\n    \"improvement_suggestion\": \"Reduce the vertical footprint of the gallery or organize secondary images in a more compact layout so core product details remain more prominent.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H10 — Help and Documentation\",\n    \"interface_element\": \"Size selection area\",\n    \"rationale\": \"A 'Size Guide' link is present, but it is very small and visually subdued compared with nearby controls, making help content less discoverable at the moment users may need it.\",\n    \"improvement_suggestion\": \"Increase the prominence of the Size Guide link through stronger contrast, larger text, or clearer placement near the size label.\",\n    \"severity\": 1\n  }\n]",
+        "finish_reason": "stop",
+        "model_returned": "gpt-5.4-2026-03-05",
+        "prompt_tokens": 2285,
+        "completion_tokens": 443,
+        "reasoning_tokens": 0,
+        "error": null
+      },
+      "Chain-of-thought": {
+        "raw": "[\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Color selection swatches\",\n    \"rationale\": \"The available colors are shown only as unlabeled circular swatches. Users must infer or remember what each color represents without visible text labels, which increases cognitive effort and can create ambiguity, especially when colors are similar.\",\n    \"improvement_suggestion\": \"Add visible color names next to or below each swatch, or include the selected color name in the interface near the selector.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Selected size option (US 9) compared with other size buttons\",\n    \"rationale\": \"The selected size is shown with a dark filled button while the selected color uses a bordered swatch style. Using different selection indicators for similar choice controls reduces consistency and makes the interface harder to scan.\",\n    \"improvement_suggestion\": \"Use a more consistent visual pattern for selected states across option selectors, such as a shared highlight, border, checkmark, or fill treatment.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Product image gallery on the left side\",\n    \"rationale\": \"The gallery includes a very large main image and multiple additional images stacked below, causing the visual emphasis to remain heavily on imagery while pushing key purchase information lower in the page flow. This creates imbalance and adds visual weight that competes with core decision-making content.\",\n    \"improvement_suggestion\": \"Reduce the vertical footprint of the image area or organize thumbnails more compactly so product details, options, and supporting information remain more balanced on screen.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H10 — Help and Documentation\",\n    \"interface_element\": \"Product purchase area\",\n    \"rationale\": \"Aside from a small 'Size Guide' link, there is no clearly visible supporting help near the purchase decision area for common shopping questions such as shipping, returns, fit, or materials care. Users may need guidance at this stage, but it is not prominently available in context.\",\n    \"improvement_suggestion\": \"Provide concise, clearly visible help links or expandable guidance near the product options for fit, returns, shipping, and care information.\",\n    \"severity\": 1\n  }\n]",
+        "finish_reason": "stop",
+        "model_returned": "gpt-5.4-2026-03-05",
+        "prompt_tokens": 2186,
+        "completion_tokens": 523,
+        "reasoning_tokens": 0,
+        "error": null
+      }
+    },
+    "03": {
+      "Zero-shot": {
+        "raw": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Cart item count in the header badge versus item quantities and summary count\",\n    \"rationale\": \"The header cart badge shows 3, while the order summary states Subtotal (4 items) and the visible quantities across products add up to 4. Conflicting counts for the same cart content create inconsistency and make users unsure which number is correct.\",\n    \"improvement_suggestion\": \"Ensure all cart count indicators use the same calculation and display the same number across the header, cart list, and order summary.\",\n    \"severity\": 3\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Payment method icons below 'Secure encrypted checkout'\",\n    \"rationale\": \"The small monochrome payment icons are difficult to recognize at a glance and do not include text labels. Users may need to rely on prior knowledge or guess which payment methods are supported.\",\n    \"improvement_suggestion\": \"Use clearer, more recognizable brand icons and/or add short text labels for supported payment methods.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Promo code field and Apply button in the order summary\",\n    \"rationale\": \"The promo code section adds a secondary task directly in the primary checkout area, increasing visual competition with the main action button. This can distract users from completing checkout.\",\n    \"improvement_suggestion\": \"De-emphasize the promo code section visually or place it in a collapsible area so the primary checkout action remains the dominant focus.\",\n    \"severity\": 1\n  }\n]",
+        "finish_reason": "stop",
+        "model_returned": "gpt-5.4-2026-03-05",
+        "prompt_tokens": 2184,
+        "completion_tokens": 374,
+        "reasoning_tokens": 0,
+        "error": null
+      },
+      "Few-shot": {
+        "raw": "[\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Top-left hamburger icon and top-right search/cart icons\",\n    \"rationale\": \"The header relies on unlabeled icons for key actions, requiring users to recall their meaning instead of recognizing them from explicit labels.\",\n    \"improvement_suggestion\": \"Add visible text labels or tooltips alongside the icons, especially for primary navigation and utility actions.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Payment/security icon row beneath the checkout button\",\n    \"rationale\": \"The small monochrome payment icons are visually ambiguous and compete for attention without clearly communicating useful information at this stage.\",\n    \"improvement_suggestion\": \"Either remove the icon row or replace it with clearer, labeled payment method indicators that provide obvious value.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Product detail formatting across cart items\",\n    \"rationale\": \"Different items present secondary details using different attribute patterns such as 'Size | Color', 'Movement | Case', and 'Material | Color', which makes scanning less uniform across the list.\",\n    \"improvement_suggestion\": \"Standardize the presentation of product attributes with a consistent structure and labeling pattern across all cart items.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H5 — Error Prevention\",\n    \"interface_element\": \"Trash/delete icons on each cart item\",\n    \"rationale\": \"The delete action is represented only by a small icon placed near product content, which increases the risk of accidental removal because the destructive action is not strongly differentiated.\",\n    \"improvement_suggestion\": \"Make the remove action more explicit with a labeled button or clearer separation and emphasis for destructive actions.\",\n    \"severity\": 2\n  }\n]",
+        "finish_reason": "stop",
+        "model_returned": "gpt-5.4-2026-03-05",
+        "prompt_tokens": 2381,
+        "completion_tokens": 423,
+        "reasoning_tokens": 0,
+        "error": null
+      },
+      "Chain-of-thought": {
+        "raw": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Cart item count in the order summary versus visible cart items\",\n    \"rationale\": \"The order summary shows \\\"Subtotal (4 items)\\\", but only three product rows are visible in the cart. Although one item has quantity 2, the interface mixes item rows and unit counts without making that distinction explicit, which can cause users to question whether the count is correct.\",\n    \"improvement_suggestion\": \"Clarify the counting convention by labeling it explicitly, such as \\\"4 units\\\" or \\\"3 products, 4 items,\\\" so the summary matches the visible structure of the cart.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Payment method icons below \\\"Secure encrypted checkout\\\"\",\n    \"rationale\": \"The payment icons are small and visually ambiguous, making it hard to recognize which payment methods are accepted at a glance. Users may need to rely on prior knowledge or guesswork instead of immediate recognition.\",\n    \"improvement_suggestion\": \"Use clearer, larger, and more recognizable payment brand logos or add text labels for the supported payment methods.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Promo code field and Apply button in the order summary\",\n    \"rationale\": \"The promo code section is given prominent space in a critical checkout area, even though it is secondary to completing the purchase. This can distract users from the primary action and add unnecessary visual competition near the checkout button.\",\n    \"improvement_suggestion\": \"Reduce the visual prominence of the promo code section, for example by placing it in a collapsible area or styling it more subtly than the primary checkout action.\",\n    \"severity\": 1\n  }\n]",
+        "finish_reason": "stop",
+        "model_returned": "gpt-5.4-2026-03-05",
+        "prompt_tokens": 2282,
+        "completion_tokens": 409,
+        "reasoning_tokens": 0,
+        "error": null
+      }
+    },
+    "04": {
+      "Zero-shot": {
+        "raw": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Filter controls in the left sidebar mixing square checkboxes for skin type and pill-shaped chips for needs\",\n    \"rationale\": \"Two different visual control styles are used for similar filtering functions without any visible explanation of why they behave differently. Users may have to wonder whether these controls support the same kind of selection or represent different interaction rules.\",\n    \"improvement_suggestion\": \"Use a more consistent filter pattern or add clearer visual cues that distinguish selection behavior, such as explicit labels, checked states, or section hints like single-select versus multi-select.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Top-right header icons without text labels\",\n    \"rationale\": \"The bag and user/account icons are presented without labels, requiring users to recognize their meaning from memory alone. This increases interpretation effort, especially for less experienced users or when icons are visually small.\",\n    \"improvement_suggestion\": \"Add short text labels, tooltips, or make the icons more explicit through stronger conventional styling and spacing.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Large decorative collection imagery dominating the main content area\",\n    \"rationale\": \"The page gives substantial space to oversized promotional images, while actionable shopping information such as product details, prices, or clear next steps is visually secondary. This can make the interface feel more decorative than task-focused.\",\n    \"improvement_suggestion\": \"Reduce the dominance of decorative imagery or balance it with clearer actionable content, such as visible category actions, product counts, or stronger calls to action near each collection.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H10 — Help and Documentation\",\n    \"interface_element\": \"Collections page and filter sidebar\",\n    \"rationale\": \"No visible help, guidance, or explanatory text is provided for how to use the filters or browse collections beyond the section headings. Users who are unsure how to narrow results or interpret the categories have no obvious on-screen assistance.\",\n    \"improvement_suggestion\": \"Provide concise help content such as a visible help link, filter guidance, or short explanatory text near the filtering controls.\",\n    \"severity\": 1\n  }\n]",
+        "finish_reason": "stop",
+        "model_returned": "gpt-5.4-2026-03-05",
+        "prompt_tokens": 2148,
+        "completion_tokens": 516,
+        "reasoning_tokens": 0,
+        "error": null
+      },
+      "Few-shot": {
+        "raw": "[\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Filter controls in the left sidebar\",\n    \"rationale\": \"The sidebar mixes square checkbox controls for skin type with pill-shaped controls for needs, making similar filtering options appear to follow different interaction patterns.\",\n    \"improvement_suggestion\": \"Use a consistent control style for all filters, or clearly differentiate the groups with labels that explain why they behave differently.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Top-right header icons\",\n    \"rationale\": \"The cart and account actions are represented only by small icons without visible text labels, requiring users to recognize their meaning from memory.\",\n    \"improvement_suggestion\": \"Add text labels or make the icons more explicit and visually prominent to reduce reliance on icon recognition alone.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Social/media icons in the footer\",\n    \"rationale\": \"The footer shows several circular icons without text labels, so users must infer what each destination or action represents.\",\n    \"improvement_suggestion\": \"Add visible labels or tooltips-equivalent text in the interface near the icons to clarify their meaning.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Collections content area with large decorative product images\",\n    \"rationale\": \"The page gives substantial space to oversized imagery and irregular shapes, which pushes actionable filtering and category information into a more secondary role.\",\n    \"improvement_suggestion\": \"Reduce the visual dominance of decorative imagery and strengthen the hierarchy of actionable content such as categories and filters.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H1 — Visibility of System Status\",\n    \"interface_element\": \"Selected navigation item and filter state visibility\",\n    \"rationale\": \"Only the top navigation item appears visibly selected, while the filter chips and checkboxes shown in the sidebar do not present a clearly active state in the current view, making it harder to tell what is currently applied at a glance.\",\n    \"improvement_suggestion\": \"Use stronger selected-state styling for active filters, such as filled chips, checkmarks, or clearer contrast changes.\",\n    \"severity\": 2\n  }\n]",
+        "finish_reason": "stop",
+        "model_returned": "gpt-5.4-2026-03-05",
+        "prompt_tokens": 2345,
+        "completion_tokens": 531,
+        "reasoning_tokens": 0,
+        "error": null
+      },
+      "Chain-of-thought": {
+        "raw": "[\n  {\n    \"violated_heuristic\": \"H1 — Visibility of System Status\",\n    \"interface_element\": \"Filter sidebar with skin type checkboxes and need chips\",\n    \"rationale\": \"The sidebar presents selectable filtering controls, but there is no visible indication of any current selection or active filter state in the shown screen. Users cannot tell at a glance whether filters are applied.\",\n    \"improvement_suggestion\": \"Display clear selected states for filter options and show an active filters summary or count near the product collection area.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Filter controls mixing square checkboxes and pill-shaped options\",\n    \"rationale\": \"Different visual control styles are used for similar filtering purposes in the same sidebar. This inconsistency can make users wonder whether the two groups behave differently or represent different interaction models.\",\n    \"improvement_suggestion\": \"Use a consistent control pattern for filters of the same type, or add clearer visual cues and labels to explain why the interaction differs.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Top-right header icons without text labels\",\n    \"rationale\": \"The cart and account-style icons are shown without labels. Users must rely on memory or interpretation of small symbols to understand their meaning.\",\n    \"improvement_suggestion\": \"Add visible text labels or more explicit icon treatments to improve immediate recognition.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Main collection page content area\",\n    \"rationale\": \"The page emphasizes large decorative imagery while showing very limited actionable product information in the main browsing area. The oversized visuals compete with task-relevant content such as product details, filtering feedback, or clearer paths to browse items.\",\n    \"improvement_suggestion\": \"Balance imagery with more directly useful browsing information, such as clearer category actions, visible product counts, or concise supporting details.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H10 — Help and Documentation\",\n    \"interface_element\": \"Page header and footer navigation\",\n    \"rationale\": \"No visible help, FAQ, support, or guidance entry point is present on the screen. Users who need assistance with browsing collections, filters, shipping, or account-related tasks have no obvious documentation access from this page.\",\n    \"improvement_suggestion\": \"Include a clearly labeled Help, FAQ, or Support link in the header or footer.\",\n    \"severity\": 1\n  }\n]",
+        "finish_reason": "stop",
+        "model_returned": "gpt-5.4-2026-03-05",
+        "prompt_tokens": 2246,
+        "completion_tokens": 573,
+        "reasoning_tokens": 0,
+        "error": null
+      }
+    },
+    "05": {
+      "Zero-shot": {
+        "raw": "[\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Top-right header icons for cart/account\",\n    \"rationale\": \"The two small outline icons in the header appear without text labels, forcing users to recognize their meaning from the symbols alone. Their small size also makes identification less immediate.\",\n    \"improvement_suggestion\": \"Add visible text labels or increase icon clarity and size so users can identify each action more easily at a glance.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Hero banner text over the large leaf background image\",\n    \"rationale\": \"The hero section uses a detailed photographic background behind a translucent text panel, which reduces text prominence and creates visual competition between decorative imagery and the main message.\",\n    \"improvement_suggestion\": \"Increase contrast and separation between content and background by using a more opaque text container, darker overlay, or simpler background treatment.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Mixed capitalization and labeling styles across navigation and section links\",\n    \"rationale\": \"The interface shows inconsistent text styling, such as title case in some navigation items and uppercase styling in links like \\\"VER TODOS\\\" and buttons. This inconsistency can make the interface feel less unified and predictable.\",\n    \"improvement_suggestion\": \"Standardize capitalization, label formatting, and typographic treatment for navigation links, buttons, and section actions across the page.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H5 — Error Prevention\",\n    \"interface_element\": \"Newsletter subscription field and submit button\",\n    \"rationale\": \"The email input appears with very low contrast and no clearly visible persistent label outside the field, which can increase the chance of entering the wrong information or misunderstanding the field's purpose.\",\n    \"improvement_suggestion\": \"Provide a clearly visible field label and improve contrast for the input text and boundary so the field purpose remains obvious and easier to use accurately.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H10 — Help and Documentation\",\n    \"interface_element\": \"Newsletter subscription section\",\n    \"rationale\": \"The subscription area presents an email field and action button but does not show any nearby explanatory help about what users will receive, expected frequency, or privacy reassurance. This leaves limited guidance for completing the task confidently.\",\n    \"improvement_suggestion\": \"Add brief supporting text near the form explaining the newsletter content, frequency, and privacy expectations.\",\n    \"severity\": 1\n  }\n]",
+        "finish_reason": "stop",
+        "model_returned": "gpt-5.4-2026-03-05",
+        "prompt_tokens": 1668,
+        "completion_tokens": 579,
+        "reasoning_tokens": 0,
+        "error": null
+      },
+      "Few-shot": {
+        "raw": "[\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Newsletter email subscription field\",\n    \"rationale\": \"The email field appears to rely only on faint placeholder text inside the input and has no persistent visible label. Once the placeholder is overlooked, users have less immediate recognition of what information is expected.\",\n    \"improvement_suggestion\": \"Add a clearly visible external label such as \\\"Email\\\" above or beside the input, while keeping example text optional inside the field.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Hero section text over photographic background\",\n    \"rationale\": \"The large background image is visually dominant and competes with the introductory text and call-to-action. This reduces content clarity and makes the primary message less prominent.\",\n    \"improvement_suggestion\": \"Increase contrast and separation between text content and the background by using a stronger overlay, simplifying the image, or reducing background visual intensity.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Top navigation menu\",\n    \"rationale\": \"The navigation links are very small and visually understated relative to the available header space, making key actions less scannable than they should be on a landing page.\",\n    \"improvement_suggestion\": \"Increase the visual prominence of navigation items through larger text size, stronger contrast, or clearer spacing.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Section headings and action labels across the page\",\n    \"rationale\": \"Different sections use noticeably different capitalization and visual treatment patterns for similar types of content and actions, which weakens consistency and makes the interface feel less standardized.\",\n    \"improvement_suggestion\": \"Define and apply a consistent style system for headings, labels, and action links across all sections.\",\n    \"severity\": 1\n  }\n]",
+        "finish_reason": "stop",
+        "model_returned": "gpt-5.4-2026-03-05",
+        "prompt_tokens": 1865,
+        "completion_tokens": 447,
+        "reasoning_tokens": 0,
+        "error": null
+      },
+      "Chain-of-thought": {
+        "raw": "[\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Hero section text over the large leaf background image\",\n    \"rationale\": \"The detailed photographic background competes with the headline and supporting text. The translucent card improves separation somewhat, but the busy image still reduces visual clarity and makes the main message harder to scan quickly.\",\n    \"improvement_suggestion\": \"Increase contrast between text and background by using a more opaque content panel, darkening or blurring the image behind the text, or simplifying the hero background.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Top-right header icons without visible labels\",\n    \"rationale\": \"The small standalone icons rely on users recognizing their meaning without textual support. This increases interpretation effort, especially when the icons are subtle and visually small.\",\n    \"improvement_suggestion\": \"Add visible text labels, tooltips, or make the icons more distinctive and larger so their purpose is immediately recognizable.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Mixed visual treatment of clickable elements across the page\",\n    \"rationale\": \"Some actions appear as filled buttons, while others such as 'VER TODOS' and footer links appear as plain text with minimal visual affordance. This inconsistency makes it less clear which elements are interactive and how actions are prioritized.\",\n    \"improvement_suggestion\": \"Apply a more consistent styling system for interactive elements, with clear distinctions between primary actions, secondary actions, and navigational links.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H5 — Error Prevention\",\n    \"interface_element\": \"Newsletter email subscription field\",\n    \"rationale\": \"The email input appears with only placeholder text and no persistent visible label or guidance. If users misinterpret the field or the placeholder becomes less noticeable, they may enter incorrect information or hesitate about what is expected.\",\n    \"improvement_suggestion\": \"Provide a persistent field label such as 'Email address' and optional helper text indicating what will happen after subscribing.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Numbered card '01' in the ritual section\",\n    \"rationale\": \"The isolated number suggests a sequence, but no other visible numbered steps are shown nearby. Users must infer what the number refers to, which weakens immediate comprehension of the content structure.\",\n    \"improvement_suggestion\": \"Clarify the sequence by showing all steps together, adding a visible step label such as 'Step 1', or removing the numbering if no full sequence is presented.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H10 — Help and Documentation\",\n    \"interface_element\": \"Overall page support and guidance options\",\n    \"rationale\": \"The interface shows navigation, promotional content, and footer links, but there is no clearly visible help, FAQ, or guidance entry point for users who may need assistance understanding products, rituals, or subscription actions.\",\n    \"improvement_suggestion\": \"Add a clearly visible help or FAQ link in the header or footer, and provide contextual guidance near key tasks such as product exploration and newsletter signup.\",\n    \"severity\": 1\n  }\n]",
+        "finish_reason": "stop",
+        "model_returned": "gpt-5.4-2026-03-05",
+        "prompt_tokens": 1766,
+        "completion_tokens": 736,
+        "reasoning_tokens": 0,
+        "error": null
+      }
+    },
+    "06": {
+      "Zero-shot": {
+        "raw": "[\n  {\n    \"violated_heuristic\": \"H6 — Recognition Rather Than Recall\",\n    \"interface_element\": \"Top navigation menu items ('Skin', 'Body', 'Hair', 'Rituals', 'About Us') displayed in very small text\",\n    \"rationale\": \"The navigation labels are difficult to read at a glance because of their very small size, which increases the effort required to identify available sections.\",\n    \"improvement_suggestion\": \"Increase the font size and visual prominence of the navigation labels so users can recognize options more easily.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H4 — Consistency and Standards\",\n    \"interface_element\": \"Cards in the 'Processo Ético e Transparente' section\",\n    \"rationale\": \"Only the middle card is filled with a dark green background while the other cards use a light background, but there is no visible explanation for this different treatment. This inconsistency may make users wonder whether the middle card has a different meaning or status.\",\n    \"improvement_suggestion\": \"Use a consistent visual style for cards with the same role, or add a clear visible indicator explaining why one card is emphasized.\",\n    \"severity\": 2\n  },\n  {\n    \"violated_heuristic\": \"H8 — Aesthetic and Minimalist Design\",\n    \"interface_element\": \"Large vertical spacing and oversized decorative imagery throughout the page\",\n    \"rationale\": \"The page uses substantial empty space and large images between content blocks, which can dilute focus and make key information less immediately accessible on screen.\",\n    \"improvement_suggestion\": \"Reduce excessive spacing and balance decorative imagery with content density so important information is easier to scan.\",\n    \"severity\": 1\n  },\n  {\n    \"violated_heuristic\": \"H10 — Help and Documentation\",\n    \"interface_element\": \"Entire page layout\",\n    \"rationale\": \"No visible help, FAQ, support entry point, or explanatory guidance is present in the interface beyond a contact email in the footer. Users needing assistance have no clearly accessible documentation on the page.\",\n    \"improvement_suggestion\": \"Add a visible help or FAQ link, or provide contextual guidance for users who need more information about products, ingredients, or processes.\",\n    \"severity\": 1\n  }\n]",
+        "finish_reason": "stop",
+        "model_returned": "gpt-5.4-2026-03-05",
+        "prompt_tokens": 1368,
+        "completion_tokens": 485,
+        "reasoning_tokens": 0,
+        "error": null
+      }
+    }
+  }
+}

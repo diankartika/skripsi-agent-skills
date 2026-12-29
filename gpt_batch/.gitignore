@@ -1,0 +1,6 @@
+# berkas besar (>100 MB, melebihi batas GitHub) dan data sementara
+batch_input/
+batch_output/
+batch_state.json
+__pycache__/
+.env
